@@ -1,7 +1,7 @@
 {
   "league": "45one Premier League",
   "leagueId": 1306638,
-  "updatedAt": "2026-11-29T05:24:24.060Z",
+  "updatedAt": "2026-11-29T14:58:30.413Z",
   "standings": [
     {
       "rank": 1,
@@ -9,80 +9,80 @@
       "entry": 5285905,
       "team": "Pap & Saka-laka",
       "manager": "Lesedi Kutumela",
-      "gw": 29,
-      "total": 794
+      "gw": 49,
+      "total": 814
     },
     {
       "rank": 2,
-      "lastRank": 3,
-      "entry": 1439254,
-      "team": "Classic XI",
-      "manager": "Ndaba Ncube",
-      "gw": 6,
-      "total": 712
-    },
-    {
-      "rank": 3,
-      "lastRank": 2,
-      "entry": 2067305,
-      "team": "Can't Get Any Wirtz",
-      "manager": "glynn mckiernan",
-      "gw": 1,
-      "total": 709
-    },
-    {
-      "rank": 4,
-      "lastRank": 4,
-      "entry": 857006,
-      "team": "DMK Denizens F.C",
-      "manager": "Rick Leitch",
-      "gw": 5,
-      "total": 709
-    },
-    {
-      "rank": 4,
       "lastRank": 7,
       "entry": 1192840,
       "team": "Uzonga fc",
       "manager": "Al~ameen X",
-      "gw": 17,
-      "total": 709
+      "gw": 49,
+      "total": 741
     },
     {
-      "rank": 6,
-      "lastRank": 5,
-      "entry": 8382938,
-      "team": "Change Name",
-      "manager": "Saleboga Ledwaba",
-      "gw": 13,
-      "total": 709
+      "rank": 3,
+      "lastRank": 4,
+      "entry": 857006,
+      "team": "DMK Denizens F.C",
+      "manager": "Rick Leitch",
+      "gw": 29,
+      "total": 733
     },
     {
-      "rank": 7,
+      "rank": 4,
+      "lastRank": 3,
+      "entry": 1439254,
+      "team": "Classic XI",
+      "manager": "Ndaba Ncube",
+      "gw": 25,
+      "total": 731
+    },
+    {
+      "rank": 5,
       "lastRank": 6,
       "entry": 30406,
       "team": "Cherki Blinders",
       "manager": "Itumeleng Lekgeu",
-      "gw": 12,
-      "total": 707
+      "gw": 34,
+      "total": 729
     },
     {
-      "rank": 8,
+      "rank": 6,
       "lastRank": 9,
       "entry": 4478709,
       "team": "TheRealGOAT FC �",
       "manager": "Mbongeni Golide",
-      "gw": 18,
-      "total": 704
+      "gw": 41,
+      "total": 727
     },
     {
-      "rank": 9,
+      "rank": 7,
+      "lastRank": 5,
+      "entry": 8382938,
+      "team": "Change Name",
+      "manager": "Saleboga Ledwaba",
+      "gw": 25,
+      "total": 721
+    },
+    {
+      "rank": 8,
       "lastRank": 12,
       "entry": 1514740,
       "team": "EndoTheWorld",
       "manager": "Koketso Kekana",
-      "gw": 21,
-      "total": 702
+      "gw": 40,
+      "total": 721
+    },
+    {
+      "rank": 9,
+      "lastRank": 2,
+      "entry": 2067305,
+      "team": "Can't Get Any Wirtz",
+      "manager": "glynn mckiernan",
+      "gw": 12,
+      "total": 720
     },
     {
       "rank": 10,
@@ -90,17 +90,17 @@
       "entry": 5022390,
       "team": "Alisson Wonderland",
       "manager": "rachel mckiernan",
-      "gw": 3,
-      "total": 693
+      "gw": 26,
+      "total": 716
     },
     {
       "rank": 11,
-      "lastRank": 10,
-      "entry": 6574790,
-      "team": "FC Russclat",
-      "manager": "Russel M",
-      "gw": 8,
-      "total": 693
+      "lastRank": 13,
+      "entry": 2764509,
+      "team": "Chazunguza FC",
+      "manager": "Wadzanai Musa",
+      "gw": 29,
+      "total": 707
     },
     {
       "rank": 12,
@@ -108,98 +108,98 @@
       "entry": 7000934,
       "team": "Bruno Penandes",
       "manager": "Chris Thomas",
-      "gw": 7,
-      "total": 692
+      "gw": 18,
+      "total": 703
     },
     {
       "rank": 13,
+      "lastRank": 10,
+      "entry": 6574790,
+      "team": "FC Russclat",
+      "manager": "Russel M",
+      "gw": 18,
+      "total": 703
+    },
+    {
+      "rank": 14,
       "lastRank": 15,
       "entry": 1665483,
       "team": "MK07",
       "manager": "Mitchlin Kingsley",
-      "gw": 13,
-      "total": 688
+      "gw": 27,
+      "total": 702
     },
     {
-      "rank": 14,
+      "rank": 15,
       "lastRank": 14,
       "entry": 525933,
       "team": "SPLURGE FC",
       "manager": "Millio César",
-      "gw": 9,
-      "total": 685
+      "gw": 24,
+      "total": 700
     },
     {
-      "rank": 15,
+      "rank": 16,
       "lastRank": 16,
       "entry": 6905421,
       "team": "Litchi FC",
       "manager": "Lee Purdon",
-      "gw": 8,
-      "total": 680
-    },
-    {
-      "rank": 16,
-      "lastRank": 13,
-      "entry": 2764509,
-      "team": "Chazunguza FC",
-      "manager": "Wadzanai Musa",
-      "gw": 1,
-      "total": 679
+      "gw": 22,
+      "total": 694
     },
     {
       "rank": 17,
-      "lastRank": 17,
-      "entry": 8519235,
-      "team": "IMBATTABLES FC",
-      "manager": "Aphiwe Mange",
-      "gw": 10,
-      "total": 669
-    },
-    {
-      "rank": 18,
       "lastRank": 18,
       "entry": 2620114,
       "team": "Ballon D'or Bhengs",
       "manager": "Nsika Bhengu",
-      "gw": 13,
-      "total": 667
+      "gw": 39,
+      "total": 693
     },
     {
-      "rank": 19,
-      "lastRank": 24,
-      "entry": 1229404,
-      "team": "The Special One",
-      "manager": "Kopano Lekgeu",
-      "gw": 19,
-      "total": 658
-    },
-    {
-      "rank": 20,
+      "rank": 18,
       "lastRank": 20,
       "entry": 6847405,
       "team": "1 Season Wonders",
       "manager": "Katlego Ledwaba",
-      "gw": 11,
-      "total": 658
+      "gw": 37,
+      "total": 684
     },
     {
-      "rank": 21,
+      "rank": 19,
+      "lastRank": 17,
+      "entry": 8519235,
+      "team": "IMBATTABLES FC",
+      "manager": "Aphiwe Mange",
+      "gw": 23,
+      "total": 682
+    },
+    {
+      "rank": 20,
       "lastRank": 21,
       "entry": 1621185,
       "team": "Smurk FC",
       "manager": "Lethabo Smurk",
-      "gw": 9,
-      "total": 655
+      "gw": 32,
+      "total": 678
+    },
+    {
+      "rank": 21,
+      "lastRank": 24,
+      "entry": 1229404,
+      "team": "The Special One",
+      "manager": "Kopano Lekgeu",
+      "gw": 37,
+      "total": 676
     },
     {
       "rank": 22,
-      "lastRank": 23,
-      "entry": 4966278,
-      "team": "Shadow FC",
-      "manager": "Sadheshan Govender",
-      "gw": 13,
-      "total": 654
+      "lastRank": 22,
+      "entry": 5974302,
+      "team": "MATuniTed",
+      "manager": "Mthoe Mlonyeni",
+      "gw": 32,
+      "total": 676
     },
     {
       "rank": 23,
@@ -207,8 +207,8 @@
       "entry": 6435257,
       "team": "Cherki Tigers",
       "manager": "Moleke NKADIMENG",
-      "gw": 2,
-      "total": 653
+      "gw": 19,
+      "total": 670
     },
     {
       "rank": 24,
@@ -216,215 +216,215 @@
       "entry": 20992,
       "team": "The Boogeyman",
       "manager": "Luto Sibotoboto",
-      "gw": 28,
-      "total": 648
+      "gw": 44,
+      "total": 664
     },
     {
       "rank": 25,
-      "lastRank": 22,
-      "entry": 5974302,
-      "team": "MATuniTed",
-      "manager": "Mthoe Mlonyeni",
-      "gw": 4,
-      "total": 648
+      "lastRank": 23,
+      "entry": 4966278,
+      "team": "Shadow FC",
+      "manager": "Sadheshan Govender",
+      "gw": 22,
+      "total": 663
     },
     {
       "rank": 26,
-      "lastRank": 25,
-      "entry": 7729245,
-      "team": "Boas club de'futbol",
-      "manager": "Tshiamo Masenya",
-      "gw": 4,
-      "total": 642
-    },
-    {
-      "rank": 27,
       "lastRank": 28,
       "entry": 7231936,
       "team": "LeroySane",
       "manager": "Leeroy Magudze",
-      "gw": 11,
-      "total": 639
+      "gw": 34,
+      "total": 662
     },
     {
-      "rank": 28,
+      "rank": 27,
       "lastRank": 30,
       "entry": 4515134,
       "team": "K-Man FC",
       "manager": "Kutloano Tshiafhula",
-      "gw": 17,
-      "total": 635
+      "gw": 41,
+      "total": 659
     },
     {
       "rank": 28,
-      "lastRank": 31,
-      "entry": 7064748,
-      "team": "Bruno Marsenal",
-      "manager": "Chris Smoothe",
-      "gw": 17,
-      "total": 635
+      "lastRank": 25,
+      "entry": 7729245,
+      "team": "Boas club de'futbol",
+      "manager": "Tshiamo Masenya",
+      "gw": 12,
+      "total": 650
     },
     {
-      "rank": 30,
-      "lastRank": 27,
-      "entry": 7927994,
-      "team": "Koto Amatsukami",
-      "manager": "Sello Ledwaba",
-      "gw": 6,
-      "total": 634
-    },
-    {
-      "rank": 31,
-      "lastRank": 26,
-      "entry": 6822432,
-      "team": "Sakadelics",
-      "manager": "Themba Zotwane",
-      "gw": 2,
-      "total": 632
-    },
-    {
-      "rank": 32,
-      "lastRank": 31,
-      "entry": 7584076,
-      "team": "Wirtz Case Scenario",
-      "manager": "Stanley Marsberg",
-      "gw": 13,
-      "total": 631
-    },
-    {
-      "rank": 33,
-      "lastRank": 31,
-      "entry": 5042302,
-      "team": "WHYESEL",
-      "manager": "Sphiwe Lekhuleni",
-      "gw": 11,
-      "total": 629
-    },
-    {
-      "rank": 34,
+      "rank": 29,
       "lastRank": 35,
       "entry": 4031988,
       "team": "DOLOLO FC",
       "manager": "Gavin Kamberipa",
-      "gw": 10,
-      "total": 623
+      "gw": 37,
+      "total": 650
+    },
+    {
+      "rank": 30,
+      "lastRank": 26,
+      "entry": 6822432,
+      "team": "Sakadelics",
+      "manager": "Themba Zotwane",
+      "gw": 18,
+      "total": 648
+    },
+    {
+      "rank": 31,
+      "lastRank": 31,
+      "entry": 5042302,
+      "team": "WHYESEL",
+      "manager": "Sphiwe Lekhuleni",
+      "gw": 30,
+      "total": 648
+    },
+    {
+      "rank": 32,
+      "lastRank": 31,
+      "entry": 7064748,
+      "team": "Bruno Marsenal",
+      "manager": "Chris Smoothe",
+      "gw": 25,
+      "total": 643
+    },
+    {
+      "rank": 33,
+      "lastRank": 31,
+      "entry": 7584076,
+      "team": "Wirtz Case Scenario",
+      "manager": "Stanley Marsberg",
+      "gw": 21,
+      "total": 639
+    },
+    {
+      "rank": 34,
+      "lastRank": 27,
+      "entry": 7927994,
+      "team": "Koto Amatsukami",
+      "manager": "Sello Ledwaba",
+      "gw": 8,
+      "total": 636
     },
     {
       "rank": 35,
-      "lastRank": 36,
-      "entry": 5758628,
-      "team": "rayfc",
-      "manager": "Urlly Ray",
-      "gw": 7,
-      "total": 620
-    },
-    {
-      "rank": 36,
       "lastRank": 34,
       "entry": 5013265,
       "team": "Sagie's Team",
       "manager": "Sagie Chetty",
-      "gw": 2,
-      "total": 617
+      "gw": 19,
+      "total": 634
+    },
+    {
+      "rank": 36,
+      "lastRank": 36,
+      "entry": 5758628,
+      "team": "rayfc",
+      "manager": "Urlly Ray",
+      "gw": 11,
+      "total": 624
     },
     {
       "rank": 37,
-      "lastRank": 37,
-      "entry": 5691503,
-      "team": "Wa lala wa Saka",
-      "manager": "Tshepang Ramatsoma",
-      "gw": 11,
-      "total": 607
-    },
-    {
-      "rank": 38,
-      "lastRank": 38,
-      "entry": 5926860,
-      "team": "Frezco FC",
-      "manager": "Colin Essi",
-      "gw": 9,
-      "total": 604
-    },
-    {
-      "rank": 39,
       "lastRank": 39,
       "entry": 2334569,
       "team": "Impossible",
       "manager": "Katleho Babedi",
-      "gw": 9,
-      "total": 602
+      "gw": 26,
+      "total": 619
     },
     {
-      "rank": 40,
-      "lastRank": 41,
-      "entry": 6270966,
-      "team": "Mtilikwe Giants",
-      "manager": "Solomon Ndhlovu",
-      "gw": 21,
-      "total": 599
-    },
-    {
-      "rank": 41,
+      "rank": 38,
       "lastRank": 40,
       "entry": 3140607,
       "team": "Shuga and Spice",
       "manager": "Tshwanelo Mokoene",
-      "gw": 6,
-      "total": 587
+      "gw": 30,
+      "total": 611
+    },
+    {
+      "rank": 39,
+      "lastRank": 37,
+      "entry": 5691503,
+      "team": "Wa lala wa Saka",
+      "manager": "Tshepang Ramatsoma",
+      "gw": 13,
+      "total": 609
+    },
+    {
+      "rank": 40,
+      "lastRank": 38,
+      "entry": 5926860,
+      "team": "Frezco FC",
+      "manager": "Colin Essi",
+      "gw": 10,
+      "total": 605
+    },
+    {
+      "rank": 41,
+      "lastRank": 41,
+      "entry": 6270966,
+      "team": "Mtilikwe Giants",
+      "manager": "Solomon Ndhlovu",
+      "gw": 23,
+      "total": 601
     },
     {
       "rank": 42,
-      "lastRank": 42,
-      "entry": 6517490,
-      "team": "mbuzi fc",
-      "manager": "Thando Mpfumadi",
-      "gw": 8,
-      "total": 583
-    },
-    {
-      "rank": 43,
       "lastRank": 43,
       "entry": 3981932,
       "team": "Stark28 FC",
       "manager": "Anthony Mashigo",
-      "gw": 8,
-      "total": 580
+      "gw": 27,
+      "total": 599
     },
     {
-      "rank": 44,
+      "rank": 43,
       "lastRank": 44,
       "entry": 784667,
       "team": "Maninji FC",
       "manager": "Idriss Maninji",
-      "gw": 11,
-      "total": 577
+      "gw": 25,
+      "total": 591
+    },
+    {
+      "rank": 44,
+      "lastRank": 42,
+      "entry": 6517490,
+      "team": "mbuzi fc",
+      "manager": "Thando Mpfumadi",
+      "gw": 15,
+      "total": 590
     },
     {
       "rank": 45,
-      "lastRank": 46,
-      "entry": 6290638,
-      "team": "OCG",
-      "manager": "Norbeth Jnr",
-      "gw": 13,
-      "total": 557
-    },
-    {
-      "rank": 46,
-      "lastRank": 45,
-      "entry": 7840183,
-      "team": "False 9",
-      "manager": "Thato Magagane",
-      "gw": 10,
-      "total": 556
-    },
-    {
-      "rank": 47,
       "lastRank": 47,
       "entry": 3202326,
       "team": "Shashalaza FC",
       "manager": "Osego Khomo",
-      "gw": 22,
-      "total": 555
+      "gw": 46,
+      "total": 579
+    },
+    {
+      "rank": 46,
+      "lastRank": 46,
+      "entry": 6290638,
+      "team": "OCG",
+      "manager": "Norbeth Jnr",
+      "gw": 23,
+      "total": 567
+    },
+    {
+      "rank": 47,
+      "lastRank": 45,
+      "entry": 7840183,
+      "team": "False 9",
+      "manager": "Thato Magagane",
+      "gw": 12,
+      "total": 558
     },
     {
       "rank": 48,
@@ -432,8 +432,8 @@
       "entry": 4212838,
       "team": "Derbyshire City",
       "manager": "Rito Baloyi",
-      "gw": 11,
-      "total": 544
+      "gw": 15,
+      "total": 548
     },
     {
       "rank": 49,
@@ -441,8 +441,8 @@
       "entry": 10686893,
       "team": "327 FC",
       "manager": "Snakhokonke Xulu",
-      "gw": 11,
-      "total": 510
+      "gw": 39,
+      "total": 538
     },
     {
       "rank": 50,
@@ -450,8 +450,8 @@
       "entry": 9084675,
       "team": "bhilaz",
       "manager": "Kardishah Mabhena",
-      "gw": 4,
-      "total": 471
+      "gw": 11,
+      "total": 478
     }
   ],
   "history": {
@@ -4751,8 +4751,8 @@
         "name": "Verbruggen",
         "club": "BHA",
         "position": "GKP",
-        "points": 0,
-        "raw": 0,
+        "points": 1,
+        "raw": 1,
         "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
@@ -4763,8 +4763,8 @@
         "name": "Silva",
         "club": "BOU",
         "position": "DEF",
-        "points": 0,
-        "raw": 0,
+        "points": 1,
+        "raw": 1,
         "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
@@ -4787,8 +4787,8 @@
         "name": "De Cuyper",
         "club": "BHA",
         "position": "DEF",
-        "points": 0,
-        "raw": 0,
+        "points": 1,
+        "raw": 1,
         "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
@@ -4799,8 +4799,8 @@
         "name": "Van Hecke",
         "club": "TOT",
         "position": "DEF",
-        "points": 0,
-        "raw": 0,
+        "points": 1,
+        "raw": 1,
         "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
@@ -4823,8 +4823,8 @@
         "name": "Tavernier",
         "club": "BOU",
         "position": "MID",
-        "points": 0,
-        "raw": 0,
+        "points": 9,
+        "raw": 9,
         "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
@@ -4835,8 +4835,8 @@
         "name": "Groß",
         "club": "BHA",
         "position": "MID",
-        "points": 0,
-        "raw": 0,
+        "points": 1,
+        "raw": 1,
         "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
@@ -4859,8 +4859,8 @@
         "name": "Evanilson",
         "club": "BOU",
         "position": "FWD",
-        "points": 0,
-        "raw": 0,
+        "points": 6,
+        "raw": 6,
         "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
@@ -4883,8 +4883,8 @@
         "name": "Kinsky",
         "club": "TOT",
         "position": "GKP",
-        "points": 0,
-        "raw": 0,
+        "points": 1,
+        "raw": 1,
         "multiplier": 0,
         "captain": false,
         "viceCaptain": false,
