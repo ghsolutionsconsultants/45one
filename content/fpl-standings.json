@@ -1,7 +1,7 @@
 {
   "league": "45one Premier League",
   "leagueId": 1306638,
-  "updatedAt": "2026-11-28T23:18:13.890Z",
+  "updatedAt": "2026-11-29T05:24:24.060Z",
   "standings": [
     {
       "rank": 1,
@@ -622,7 +622,7 @@
       {
         "event": 12,
         "points": 12,
-        "bench": 13,
+        "bench": 15,
         "hit": 0,
         "transfers": 1
       }
