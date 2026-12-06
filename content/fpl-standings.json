@@ -1,7 +1,7 @@
 {
   "league": "45one Premier League",
   "leagueId": 1306638,
-  "updatedAt": "2026-12-05T23:46:57.211Z",
+  "updatedAt": "2026-12-06T05:37:51.959Z",
   "standings": [
     {
       "rank": 1,
@@ -135,8 +135,8 @@
       "entry": 2620114,
       "team": "Ballon D'or Bhengs",
       "manager": "Nsika Bhengu",
-      "gw": 49,
-      "total": 804
+      "gw": 48,
+      "total": 803
     },
     {
       "rank": 16,
