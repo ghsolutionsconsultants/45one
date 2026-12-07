@@ -1,7 +1,7 @@
 {
   "league": "45one Premier League",
   "leagueId": 1306638,
-  "updatedAt": "2026-12-07T05:58:31.028Z",
+  "updatedAt": "2026-12-07T18:52:28.344Z",
   "standings": [
     {
       "rank": 1,
@@ -41,6 +41,15 @@
     },
     {
       "rank": 5,
+      "lastRank": 2,
+      "entry": 2067305,
+      "team": "Can't Get Any Wirtz",
+      "manager": "glynn mckiernan",
+      "gw": 34,
+      "total": 852
+    },
+    {
+      "rank": 6,
       "lastRank": 3,
       "entry": 857006,
       "team": "DMK Denizens F.C",
@@ -49,7 +58,7 @@
       "total": 852
     },
     {
-      "rank": 6,
+      "rank": 7,
       "lastRank": 13,
       "entry": 8382938,
       "team": "Change Name",
@@ -58,16 +67,16 @@
       "total": 847
     },
     {
-      "rank": 7,
-      "lastRank": 2,
-      "entry": 2067305,
-      "team": "Can't Get Any Wirtz",
-      "manager": "glynn mckiernan",
-      "gw": 27,
-      "total": 845
+      "rank": 8,
+      "lastRank": 8,
+      "entry": 5022390,
+      "team": "Alisson Wonderland",
+      "manager": "rachel mckiernan",
+      "gw": 51,
+      "total": 844
     },
     {
-      "rank": 8,
+      "rank": 9,
       "lastRank": 7,
       "entry": 1439254,
       "team": "Classic XI",
@@ -76,22 +85,13 @@
       "total": 841
     },
     {
-      "rank": 9,
+      "rank": 10,
       "lastRank": 11,
       "entry": 1514740,
       "team": "EndoTheWorld",
       "manager": "Koketso Kekana",
       "gw": 64,
       "total": 838
-    },
-    {
-      "rank": 10,
-      "lastRank": 8,
-      "entry": 5022390,
-      "team": "Alisson Wonderland",
-      "manager": "rachel mckiernan",
-      "gw": 35,
-      "total": 828
     },
     {
       "rank": 11,
@@ -248,6 +248,15 @@
     },
     {
       "rank": 28,
+      "lastRank": 27,
+      "entry": 7927994,
+      "team": "Koto Amatsukami",
+      "manager": "Sello Ledwaba",
+      "gw": 48,
+      "total": 773
+    },
+    {
+      "rank": 29,
       "lastRank": 32,
       "entry": 5042302,
       "team": "WHYESEL",
@@ -256,22 +265,13 @@
       "total": 771
     },
     {
-      "rank": 29,
+      "rank": 30,
       "lastRank": 24,
       "entry": 4966278,
       "team": "Shadow FC",
       "manager": "Sadheshan Govender",
       "gw": 42,
       "total": 770
-    },
-    {
-      "rank": 30,
-      "lastRank": 27,
-      "entry": 7927994,
-      "team": "Koto Amatsukami",
-      "manager": "Sello Ledwaba",
-      "gw": 42,
-      "total": 767
     },
     {
       "rank": 31,
@@ -329,21 +329,21 @@
     },
     {
       "rank": 37,
+      "lastRank": 37,
+      "entry": 5926860,
+      "team": "Frezco FC",
+      "manager": "Colin Essi",
+      "gw": 50,
+      "total": 727
+    },
+    {
+      "rank": 38,
       "lastRank": 36,
       "entry": 5013265,
       "team": "Sagie's Team",
       "manager": "Sagie Chetty",
       "gw": 41,
       "total": 722
-    },
-    {
-      "rank": 38,
-      "lastRank": 37,
-      "entry": 5926860,
-      "team": "Frezco FC",
-      "manager": "Colin Essi",
-      "gw": 39,
-      "total": 716
     },
     {
       "rank": 39,
@@ -383,6 +383,15 @@
     },
     {
       "rank": 43,
+      "lastRank": 45,
+      "entry": 6290638,
+      "team": "OCG",
+      "manager": "Norbeth Jnr",
+      "gw": 49,
+      "total": 700
+    },
+    {
+      "rank": 44,
       "lastRank": 42,
       "entry": 5691503,
       "team": "Wa lala wa Saka",
@@ -391,22 +400,13 @@
       "total": 698
     },
     {
-      "rank": 44,
+      "rank": 45,
       "lastRank": 44,
       "entry": 784667,
       "team": "Maninji FC",
       "manager": "Idriss Maninji",
       "gw": 39,
       "total": 693
-    },
-    {
-      "rank": 45,
-      "lastRank": 45,
-      "entry": 6290638,
-      "team": "OCG",
-      "manager": "Norbeth Jnr",
-      "gw": 41,
-      "total": 692
     },
     {
       "rank": 46,
@@ -428,21 +428,21 @@
     },
     {
       "rank": 48,
-      "lastRank": 48,
-      "entry": 7840183,
-      "team": "False 9",
-      "manager": "Thato Magagane",
-      "gw": 46,
-      "total": 657
-    },
-    {
-      "rank": 49,
       "lastRank": 47,
       "entry": 4212838,
       "team": "Derbyshire City",
       "manager": "Rito Baloyi",
-      "gw": 31,
-      "total": 650
+      "gw": 42,
+      "total": 661
+    },
+    {
+      "rank": 49,
+      "lastRank": 48,
+      "entry": 7840183,
+      "team": "False 9",
+      "manager": "Thato Magagane",
+      "gw": 47,
+      "total": 658
     },
     {
       "rank": 50,
@@ -450,8 +450,8 @@
       "entry": 9084675,
       "team": "bhilaz",
       "manager": "Kardishah Mabhena",
-      "gw": 28,
-      "total": 589
+      "gw": 31,
+      "total": 592
     }
   ],
   "history": {
@@ -1649,8 +1649,8 @@
       },
       {
         "event": 14,
-        "points": 27,
-        "bench": 20,
+        "points": 34,
+        "bench": 19,
         "hit": 0,
         "transfers": 0
       }
@@ -2449,8 +2449,8 @@
       },
       {
         "event": 14,
-        "points": 31,
-        "bench": 20,
+        "points": 42,
+        "bench": 9,
         "hit": 0,
         "transfers": 0
       }
@@ -2949,8 +2949,8 @@
       },
       {
         "event": 14,
-        "points": 35,
-        "bench": 17,
+        "points": 51,
+        "bench": 4,
         "hit": 0,
         "transfers": 0
       }
@@ -3449,8 +3449,8 @@
       },
       {
         "event": 14,
-        "points": 39,
-        "bench": 11,
+        "points": 50,
+        "bench": 0,
         "hit": 0,
         "transfers": 0
       }
@@ -3749,8 +3749,8 @@
       },
       {
         "event": 14,
-        "points": 41,
-        "bench": 8,
+        "points": 49,
+        "bench": 0,
         "hit": 0,
         "transfers": 0
       }
@@ -4949,8 +4949,8 @@
       },
       {
         "event": 14,
-        "points": 46,
-        "bench": 1,
+        "points": 47,
+        "bench": 0,
         "hit": 0,
         "transfers": 0
       }
@@ -5049,8 +5049,8 @@
       },
       {
         "event": 14,
-        "points": 42,
-        "bench": 6,
+        "points": 48,
+        "bench": 0,
         "hit": 0,
         "transfers": 0
       }
@@ -5342,8 +5342,8 @@
       },
       {
         "event": 14,
-        "points": 28,
-        "bench": 8,
+        "points": 31,
+        "bench": 5,
         "hit": 0,
         "transfers": 0
       }
