@@ -1,7 +1,7 @@
 {
   "league": "45one Premier League",
   "leagueId": 1306638,
-  "updatedAt": "2026-12-13T20:51:20.749Z",
+  "updatedAt": "2026-12-14T12:14:22.873Z",
   "standings": [
     {
       "rank": 1,
@@ -32,6 +32,15 @@
     },
     {
       "rank": 4,
+      "lastRank": 7,
+      "entry": 8382938,
+      "team": "Change Name",
+      "manager": "Saleboga Ledwaba",
+      "gw": 60,
+      "total": 907
+    },
+    {
+      "rank": 5,
       "lastRank": 9,
       "entry": 1439254,
       "team": "Classic XI",
@@ -40,7 +49,7 @@
       "total": 906
     },
     {
-      "rank": 5,
+      "rank": 6,
       "lastRank": 12,
       "entry": 30406,
       "team": "Cherki Blinders",
@@ -49,22 +58,13 @@
       "total": 906
     },
     {
-      "rank": 6,
+      "rank": 7,
       "lastRank": 10,
       "entry": 1514740,
       "team": "EndoTheWorld",
       "manager": "Koketso Kekana",
       "gw": 68,
       "total": 906
-    },
-    {
-      "rank": 7,
-      "lastRank": 7,
-      "entry": 8382938,
-      "team": "Change Name",
-      "manager": "Saleboga Ledwaba",
-      "gw": 58,
-      "total": 905
     },
     {
       "rank": 8,
@@ -135,8 +135,8 @@
       "entry": 525933,
       "team": "SPLURGE FC",
       "manager": "Millio César",
-      "gw": 49,
-      "total": 873
+      "gw": 51,
+      "total": 875
     },
     {
       "rank": 16,
@@ -234,8 +234,8 @@
       "entry": 5974302,
       "team": "MATuniTed",
       "manager": "Mthoe Mlonyeni",
-      "gw": 38,
-      "total": 835
+      "gw": 39,
+      "total": 836
     },
     {
       "rank": 27,
@@ -243,8 +243,8 @@
       "entry": 20992,
       "team": "The Boogeyman",
       "manager": "Luto Sibotoboto",
-      "gw": 41,
-      "total": 832
+      "gw": 43,
+      "total": 834
     },
     {
       "rank": 28,
@@ -252,8 +252,8 @@
       "entry": 7064748,
       "team": "Bruno Marsenal",
       "manager": "Chris Smoothe",
-      "gw": 55,
-      "total": 832
+      "gw": 56,
+      "total": 833
     },
     {
       "rank": 29,
@@ -279,8 +279,8 @@
       "entry": 7927994,
       "team": "Koto Amatsukami",
       "manager": "Sello Ledwaba",
-      "gw": 51,
-      "total": 824
+      "gw": 52,
+      "total": 825
     },
     {
       "rank": 32,
@@ -306,8 +306,8 @@
       "entry": 6517490,
       "team": "mbuzi fc",
       "manager": "Thando Mpfumadi",
-      "gw": 66,
-      "total": 803
+      "gw": 69,
+      "total": 806
     },
     {
       "rank": 35,
@@ -360,8 +360,8 @@
       "entry": 5926860,
       "team": "Frezco FC",
       "manager": "Colin Essi",
-      "gw": 39,
-      "total": 766
+      "gw": 40,
+      "total": 767
     },
     {
       "rank": 41,
@@ -423,8 +423,8 @@
       "entry": 10686893,
       "team": "327 FC",
       "manager": "Snakhokonke Xulu",
-      "gw": 44,
-      "total": 711
+      "gw": 45,
+      "total": 712
     },
     {
       "rank": 48,
@@ -556,8 +556,8 @@
       },
       {
         "event": 15,
-        "points": 5,
-        "bench": 11,
+        "points": 43,
+        "bench": 14,
         "hit": 0,
         "transfers": 0
       }
@@ -663,7 +663,7 @@
       },
       {
         "event": 15,
-        "points": 34,
+        "points": 83,
         "bench": 0,
         "hit": 0,
         "transfers": 1
@@ -770,8 +770,8 @@
       },
       {
         "event": 15,
-        "points": 24,
-        "bench": 0,
+        "points": 51,
+        "bench": 3,
         "hit": 0,
         "transfers": 1
       }
@@ -877,8 +877,8 @@
       },
       {
         "event": 15,
-        "points": 17,
-        "bench": 11,
+        "points": 49,
+        "bench": 14,
         "hit": 0,
         "transfers": 1
       }
@@ -984,8 +984,8 @@
       },
       {
         "event": 15,
-        "points": 30,
-        "bench": 0,
+        "points": 73,
+        "bench": 4,
         "hit": 0,
         "transfers": 1
       }
@@ -1091,8 +1091,8 @@
       },
       {
         "event": 15,
-        "points": 20,
-        "bench": 5,
+        "points": 41,
+        "bench": 9,
         "hit": 0,
         "transfers": 0
       }
@@ -1198,7 +1198,7 @@
       },
       {
         "event": 15,
-        "points": 15,
+        "points": 38,
         "bench": 19,
         "hit": 0,
         "transfers": 1
@@ -1305,8 +1305,8 @@
       },
       {
         "event": 15,
-        "points": 27,
-        "bench": 0,
+        "points": 65,
+        "bench": 6,
         "hit": 0,
         "transfers": 2
       }
@@ -1412,8 +1412,8 @@
       },
       {
         "event": 15,
-        "points": 25,
-        "bench": 0,
+        "points": 68,
+        "bench": 2,
         "hit": 0,
         "transfers": 1
       }
@@ -1519,8 +1519,8 @@
       },
       {
         "event": 15,
-        "points": 19,
-        "bench": 0,
+        "points": 56,
+        "bench": 12,
         "hit": 0,
         "transfers": 0
       }
@@ -1626,8 +1626,8 @@
       },
       {
         "event": 15,
-        "points": 21,
-        "bench": 1,
+        "points": 58,
+        "bench": 5,
         "hit": 0,
         "transfers": 1
       }
@@ -1733,8 +1733,8 @@
       },
       {
         "event": 15,
-        "points": 21,
-        "bench": 9,
+        "points": 46,
+        "bench": 16,
         "hit": 0,
         "transfers": 0
       }
@@ -1840,8 +1840,8 @@
       },
       {
         "event": 15,
-        "points": 14,
-        "bench": 0,
+        "points": 43,
+        "bench": 21,
         "hit": 0,
         "transfers": 1
       }
@@ -1947,8 +1947,8 @@
       },
       {
         "event": 15,
-        "points": 33,
-        "bench": 11,
+        "points": 71,
+        "bench": 16,
         "hit": 0,
         "transfers": 0
       }
@@ -2054,8 +2054,8 @@
       },
       {
         "event": 15,
-        "points": 27,
-        "bench": 6,
+        "points": 65,
+        "bench": 10,
         "hit": 0,
         "transfers": 0
       }
@@ -2161,8 +2161,8 @@
       },
       {
         "event": 15,
-        "points": 25,
-        "bench": 3,
+        "points": 108,
+        "bench": 13,
         "hit": 0,
         "transfers": 0
       }
@@ -2268,7 +2268,7 @@
       },
       {
         "event": 15,
-        "points": 5,
+        "points": 52,
         "bench": 1,
         "hit": 0,
         "transfers": 0
@@ -2375,8 +2375,8 @@
       },
       {
         "event": 15,
-        "points": 27,
-        "bench": 1,
+        "points": 58,
+        "bench": 5,
         "hit": 0,
         "transfers": 1
       }
@@ -2482,8 +2482,8 @@
       },
       {
         "event": 15,
-        "points": 17,
-        "bench": 5,
+        "points": 33,
+        "bench": 7,
         "hit": 0,
         "transfers": 3
       }
@@ -2589,8 +2589,8 @@
       },
       {
         "event": 15,
-        "points": 14,
-        "bench": 0,
+        "points": 41,
+        "bench": 3,
         "hit": 0,
         "transfers": 0
       }
@@ -2696,8 +2696,8 @@
       },
       {
         "event": 15,
-        "points": 27,
-        "bench": 1,
+        "points": 46,
+        "bench": 5,
         "hit": 0,
         "transfers": 1
       }
@@ -2803,8 +2803,8 @@
       },
       {
         "event": 15,
-        "points": 25,
-        "bench": 16,
+        "points": 40,
+        "bench": 23,
         "hit": 0,
         "transfers": 1
       }
@@ -2910,8 +2910,8 @@
       },
       {
         "event": 15,
-        "points": 27,
-        "bench": 8,
+        "points": 72,
+        "bench": 9,
         "hit": 0,
         "transfers": 0
       }
@@ -3017,8 +3017,8 @@
       },
       {
         "event": 15,
-        "points": 18,
-        "bench": 0,
+        "points": 37,
+        "bench": 20,
         "hit": 0,
         "transfers": 1
       }
@@ -3124,7 +3124,7 @@
       },
       {
         "event": 15,
-        "points": 25,
+        "points": 39,
         "bench": 1,
         "hit": 0,
         "transfers": 0
@@ -3231,8 +3231,8 @@
       },
       {
         "event": 15,
-        "points": 24,
-        "bench": 1,
+        "points": 56,
+        "bench": 4,
         "hit": 0,
         "transfers": 2
       }
@@ -3338,8 +3338,8 @@
       },
       {
         "event": 15,
-        "points": 25,
-        "bench": 8,
+        "points": 72,
+        "bench": 12,
         "hit": 0,
         "transfers": 2
       }
@@ -3445,7 +3445,7 @@
       },
       {
         "event": 15,
-        "points": 30,
+        "points": 85,
         "bench": 6,
         "hit": 0,
         "transfers": 0
@@ -3552,8 +3552,8 @@
       },
       {
         "event": 15,
-        "points": 44,
-        "bench": 0,
+        "points": 69,
+        "bench": 4,
         "hit": 0,
         "transfers": 1
       }
@@ -3659,7 +3659,7 @@
       },
       {
         "event": 15,
-        "points": 20,
+        "points": 40,
         "bench": 0,
         "hit": 0,
         "transfers": 0
@@ -3766,7 +3766,7 @@
       },
       {
         "event": 15,
-        "points": 23,
+        "points": 39,
         "bench": 0,
         "hit": 0,
         "transfers": 0
@@ -3873,8 +3873,8 @@
       },
       {
         "event": 15,
-        "points": 47,
-        "bench": 0,
+        "points": 86,
+        "bench": 9,
         "hit": 0,
         "transfers": 2
       }
@@ -3980,8 +3980,8 @@
       },
       {
         "event": 15,
-        "points": 32,
-        "bench": 0,
+        "points": 44,
+        "bench": 8,
         "hit": 0,
         "transfers": 0
       }
@@ -4087,8 +4087,8 @@
       },
       {
         "event": 15,
-        "points": 32,
-        "bench": 6,
+        "points": 71,
+        "bench": 22,
         "hit": 0,
         "transfers": 3
       }
@@ -4194,7 +4194,7 @@
       },
       {
         "event": 15,
-        "points": 32,
+        "points": 67,
         "bench": 0,
         "hit": 0,
         "transfers": 0
@@ -4301,8 +4301,8 @@
       },
       {
         "event": 15,
-        "points": 40,
-        "bench": 0,
+        "points": 78,
+        "bench": 16,
         "hit": 0,
         "transfers": 0
       }
@@ -4408,8 +4408,8 @@
       },
       {
         "event": 15,
-        "points": 20,
-        "bench": 6,
+        "points": 63,
+        "bench": 7,
         "hit": 0,
         "transfers": 0
       }
@@ -4515,8 +4515,8 @@
       },
       {
         "event": 15,
-        "points": 36,
-        "bench": 0,
+        "points": 75,
+        "bench": 2,
         "hit": 4,
         "transfers": 2
       }
@@ -4622,8 +4622,8 @@
       },
       {
         "event": 15,
-        "points": 22,
-        "bench": 0,
+        "points": 63,
+        "bench": 5,
         "hit": 0,
         "transfers": 1
       }
@@ -4729,8 +4729,8 @@
       },
       {
         "event": 15,
-        "points": 20,
-        "bench": 18,
+        "points": 43,
+        "bench": 19,
         "hit": 0,
         "transfers": 0
       }
@@ -4836,8 +4836,8 @@
       },
       {
         "event": 15,
-        "points": 19,
-        "bench": 9,
+        "points": 56,
+        "bench": 10,
         "hit": 0,
         "transfers": 1
       }
@@ -4943,7 +4943,7 @@
       },
       {
         "event": 15,
-        "points": 44,
+        "points": 53,
         "bench": 1,
         "hit": 0,
         "transfers": 0
@@ -5050,8 +5050,8 @@
       },
       {
         "event": 15,
-        "points": 20,
-        "bench": 10,
+        "points": 52,
+        "bench": 13,
         "hit": 0,
         "transfers": 0
       }
@@ -5157,8 +5157,8 @@
       },
       {
         "event": 15,
-        "points": 37,
-        "bench": 0,
+        "points": 89,
+        "bench": 1,
         "hit": 0,
         "transfers": 0
       }
@@ -5264,8 +5264,8 @@
       },
       {
         "event": 15,
-        "points": 14,
-        "bench": 0,
+        "points": 44,
+        "bench": -2,
         "hit": 0,
         "transfers": 0
       }
@@ -5371,8 +5371,8 @@
       },
       {
         "event": 15,
-        "points": 37,
-        "bench": -1,
+        "points": 52,
+        "bench": 11,
         "hit": 0,
         "transfers": 0
       }
@@ -5478,8 +5478,8 @@
       },
       {
         "event": 15,
-        "points": 6,
-        "bench": 6,
+        "points": 60,
+        "bench": 19,
         "hit": 0,
         "transfers": 0
       }
@@ -5585,8 +5585,8 @@
       },
       {
         "event": 15,
-        "points": 20,
-        "bench": 1,
+        "points": 56,
+        "bench": 4,
         "hit": 0,
         "transfers": 2
       }
@@ -5685,8 +5685,8 @@
       },
       {
         "event": 15,
-        "points": 16,
-        "bench": 4,
+        "points": 52,
+        "bench": 8,
         "hit": 0,
         "transfers": 0
       }
@@ -5771,8 +5771,8 @@
       },
       {
         "event": 15,
-        "points": 17,
-        "bench": 7,
+        "points": 44,
+        "bench": 14,
         "hit": 0,
         "transfers": 0
       }
@@ -5792,8 +5792,8 @@
     "gw": 15,
     "team": "Shuga and Spice",
     "manager": "Tshwanelo Mokoene",
-    "points": 25,
-    "bench": 3,
+    "points": 108,
+    "bench": 13,
     "hit": 0,
     "chip": "3xc",
     "players": [
