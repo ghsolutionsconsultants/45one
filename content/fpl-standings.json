@@ -1,7 +1,7 @@
 {
   "league": "45one Premier League",
   "leagueId": 1306638,
-  "updatedAt": "2026-12-19T11:26:05.760Z",
+  "updatedAt": "2026-12-19T16:28:17.062Z",
   "standings": [
     {
       "rank": 1,
@@ -9,377 +9,377 @@
       "entry": 5285905,
       "team": "Pap & Saka-laka",
       "manager": "Lesedi Kutumela",
-      "gw": 82,
-      "total": 1019
+      "gw": 47,
+      "total": 1066
     },
     {
       "rank": 2,
-      "lastRank": 6,
-      "entry": 857006,
-      "team": "DMK Denizens F.C",
-      "manager": "Rick Leitch",
-      "gw": 73,
-      "total": 925
-    },
-    {
-      "rank": 3,
-      "lastRank": 4,
+      "lastRank": 3,
       "entry": 2764509,
       "team": "Chazunguza FC",
       "manager": "Wadzanai Musa",
-      "gw": 67,
-      "total": 922
+      "gw": 46,
+      "total": 968
+    },
+    {
+      "rank": 3,
+      "lastRank": 2,
+      "entry": 857006,
+      "team": "DMK Denizens F.C",
+      "manager": "Rick Leitch",
+      "gw": 36,
+      "total": 961
     },
     {
       "rank": 4,
-      "lastRank": 7,
-      "entry": 8382938,
-      "team": "Change Name",
-      "manager": "Saleboga Ledwaba",
-      "gw": 70,
-      "total": 917
-    },
-    {
-      "rank": 5,
-      "lastRank": 5,
-      "entry": 2067305,
-      "team": "Can't Get Any Wirtz",
-      "manager": "glynn mckiernan",
-      "gw": 60,
-      "total": 912
-    },
-    {
-      "rank": 6,
-      "lastRank": 9,
+      "lastRank": 6,
       "entry": 1439254,
       "team": "Classic XI",
       "manager": "Ndaba Ncube",
-      "gw": 67,
-      "total": 908
+      "gw": 52,
+      "total": 960
     },
     {
-      "rank": 7,
-      "lastRank": 3,
-      "entry": 4478709,
-      "team": "TheRealGOAT FC �",
-      "manager": "Mbongeni Golide",
-      "gw": 49,
-      "total": 906
-    },
-    {
-      "rank": 8,
-      "lastRank": 2,
+      "rank": 5,
+      "lastRank": 8,
       "entry": 1192840,
       "team": "Uzonga fc",
       "manager": "Al~ameen X",
       "gw": 47,
-      "total": 906
+      "total": 949
     },
     {
-      "rank": 9,
-      "lastRank": 12,
+      "rank": 6,
+      "lastRank": 7,
+      "entry": 4478709,
+      "team": "TheRealGOAT FC �",
+      "manager": "Mbongeni Golide",
+      "gw": 31,
+      "total": 937
+    },
+    {
+      "rank": 7,
+      "lastRank": 5,
+      "entry": 2067305,
+      "team": "Can't Get Any Wirtz",
+      "manager": "glynn mckiernan",
+      "gw": 23,
+      "total": 935
+    },
+    {
+      "rank": 8,
+      "lastRank": 9,
       "entry": 30406,
       "team": "Cherki Blinders",
       "manager": "Itumeleng Lekgeu",
-      "gw": 83,
-      "total": 906
+      "gw": 28,
+      "total": 934
+    },
+    {
+      "rank": 9,
+      "lastRank": 4,
+      "entry": 8382938,
+      "team": "Change Name",
+      "manager": "Saleboga Ledwaba",
+      "gw": 12,
+      "total": 929
     },
     {
       "rank": 10,
+      "lastRank": 11,
+      "entry": 6574790,
+      "team": "FC Russclat",
+      "manager": "Russel M",
+      "gw": 33,
+      "total": 922
+    },
+    {
+      "rank": 11,
       "lastRank": 10,
       "entry": 1514740,
       "team": "EndoTheWorld",
       "manager": "Koketso Kekana",
-      "gw": 68,
-      "total": 906
-    },
-    {
-      "rank": 11,
-      "lastRank": 15,
-      "entry": 6574790,
-      "team": "FC Russclat",
-      "manager": "Russel M",
-      "gw": 78,
-      "total": 889
+      "gw": 13,
+      "total": 919
     },
     {
       "rank": 12,
-      "lastRank": 8,
-      "entry": 5022390,
-      "team": "Alisson Wonderland",
-      "manager": "rachel mckiernan",
-      "gw": 42,
-      "total": 886
-    },
-    {
-      "rank": 13,
-      "lastRank": 11,
+      "lastRank": 13,
       "entry": 525933,
       "team": "SPLURGE FC",
       "manager": "Millio César",
-      "gw": 61,
-      "total": 885
+      "gw": 32,
+      "total": 917
     },
     {
-      "rank": 14,
+      "rank": 13,
       "lastRank": 14,
       "entry": 6905421,
       "team": "Litchi FC",
       "manager": "Lee Purdon",
-      "gw": 65,
-      "total": 882
+      "gw": 34,
+      "total": 916
     },
     {
-      "rank": 15,
+      "rank": 14,
       "lastRank": 17,
-      "entry": 2620114,
-      "team": "Ballon D'or Bhengs",
-      "manager": "Nsika Bhengu",
-      "gw": 71,
-      "total": 876
-    },
-    {
-      "rank": 16,
-      "lastRank": 13,
-      "entry": 7000934,
-      "team": "Bruno Penandes",
-      "manager": "Chris Thomas",
-      "gw": 51,
-      "total": 873
-    },
-    {
-      "rank": 17,
-      "lastRank": 16,
       "entry": 8519235,
       "team": "IMBATTABLES FC",
       "manager": "Aphiwe Mange",
-      "gw": 57,
-      "total": 866
+      "gw": 43,
+      "total": 909
+    },
+    {
+      "rank": 15,
+      "lastRank": 12,
+      "entry": 5022390,
+      "team": "Alisson Wonderland",
+      "manager": "rachel mckiernan",
+      "gw": 20,
+      "total": 906
+    },
+    {
+      "rank": 16,
+      "lastRank": 16,
+      "entry": 7000934,
+      "team": "Bruno Penandes",
+      "manager": "Chris Thomas",
+      "gw": 32,
+      "total": 905
+    },
+    {
+      "rank": 17,
+      "lastRank": 15,
+      "entry": 2620114,
+      "team": "Ballon D'or Bhengs",
+      "manager": "Nsika Bhengu",
+      "gw": 19,
+      "total": 895
     },
     {
       "rank": 18,
-      "lastRank": 24,
-      "entry": 6435257,
-      "team": "Cherki Tigers",
-      "manager": "Moleke NKADIMENG",
-      "gw": 71,
-      "total": 854
-    },
-    {
-      "rank": 19,
-      "lastRank": 22,
+      "lastRank": 19,
       "entry": 1665483,
       "team": "MK07",
       "manager": "Mitchlin Kingsley",
-      "gw": 65,
-      "total": 853
+      "gw": 41,
+      "total": 894
+    },
+    {
+      "rank": 19,
+      "lastRank": 30,
+      "entry": 4515134,
+      "team": "K-Man FC",
+      "manager": "Kutloano Tshiafhula",
+      "gw": 59,
+      "total": 890
     },
     {
       "rank": 20,
-      "lastRank": 31,
+      "lastRank": 20,
       "entry": 7729245,
       "team": "Boas club de'futbol",
       "manager": "Tshiamo Masenya",
-      "gw": 89,
-      "total": 853
+      "gw": 33,
+      "total": 886
     },
     {
       "rank": 21,
-      "lastRank": 25,
-      "entry": 6847405,
-      "team": "1 Season Wonders",
-      "manager": "Katlego Ledwaba",
-      "gw": 75,
-      "total": 852
-    },
-    {
-      "rank": 22,
-      "lastRank": 19,
-      "entry": 1621185,
-      "team": "Smurk FC",
-      "manager": "Lethabo Smurk",
-      "gw": 59,
-      "total": 851
-    },
-    {
-      "rank": 23,
-      "lastRank": 30,
-      "entry": 4966278,
-      "team": "Shadow FC",
-      "manager": "Sadheshan Govender",
-      "gw": 79,
-      "total": 849
-    },
-    {
-      "rank": 24,
-      "lastRank": 27,
+      "lastRank": 24,
       "entry": 6822432,
       "team": "Sakadelics",
       "manager": "Themba Zotwane",
-      "gw": 73,
-      "total": 847
+      "gw": 38,
+      "total": 885
     },
     {
-      "rank": 25,
-      "lastRank": 18,
+      "rank": 22,
+      "lastRank": 25,
       "entry": 5974302,
       "team": "MATuniTed",
       "manager": "Mthoe Mlonyeni",
-      "gw": 46,
-      "total": 843
+      "gw": 40,
+      "total": 883
+    },
+    {
+      "rank": 23,
+      "lastRank": 18,
+      "entry": 6435257,
+      "team": "Cherki Tigers",
+      "manager": "Moleke NKADIMENG",
+      "gw": 28,
+      "total": 882
+    },
+    {
+      "rank": 24,
+      "lastRank": 22,
+      "entry": 1621185,
+      "team": "Smurk FC",
+      "manager": "Lethabo Smurk",
+      "gw": 30,
+      "total": 881
+    },
+    {
+      "rank": 25,
+      "lastRank": 31,
+      "entry": 5042302,
+      "team": "WHYESEL",
+      "manager": "Sphiwe Lekhuleni",
+      "gw": 51,
+      "total": 878
     },
     {
       "rank": 26,
-      "lastRank": 28,
-      "entry": 7927994,
-      "team": "Koto Amatsukami",
-      "manager": "Sello Ledwaba",
-      "gw": 62,
-      "total": 835
+      "lastRank": 21,
+      "entry": 6847405,
+      "team": "1 Season Wonders",
+      "manager": "Katlego Ledwaba",
+      "gw": 26,
+      "total": 878
     },
     {
       "rank": 27,
       "lastRank": 23,
-      "entry": 7231936,
-      "team": "LeroySane",
-      "manager": "Leeroy Magudze",
-      "gw": 51,
-      "total": 835
+      "entry": 4966278,
+      "team": "Shadow FC",
+      "manager": "Sadheshan Govender",
+      "gw": 27,
+      "total": 876
     },
     {
       "rank": 28,
-      "lastRank": 20,
+      "lastRank": 28,
       "entry": 20992,
       "team": "The Boogeyman",
       "manager": "Luto Sibotoboto",
-      "gw": 43,
-      "total": 834
+      "gw": 40,
+      "total": 874
     },
     {
       "rank": 29,
-      "lastRank": 26,
-      "entry": 7064748,
-      "team": "Bruno Marsenal",
-      "manager": "Chris Smoothe",
-      "gw": 56,
-      "total": 833
+      "lastRank": 27,
+      "entry": 7231936,
+      "team": "LeroySane",
+      "manager": "Leeroy Magudze",
+      "gw": 39,
+      "total": 874
     },
     {
       "rank": 30,
-      "lastRank": 21,
-      "entry": 4515134,
-      "team": "K-Man FC",
-      "manager": "Kutloano Tshiafhula",
-      "gw": 40,
-      "total": 831
+      "lastRank": 26,
+      "entry": 7927994,
+      "team": "Koto Amatsukami",
+      "manager": "Sello Ledwaba",
+      "gw": 35,
+      "total": 870
     },
     {
       "rank": 31,
-      "lastRank": 29,
-      "entry": 5042302,
-      "team": "WHYESEL",
-      "manager": "Sphiwe Lekhuleni",
-      "gw": 56,
-      "total": 827
-    },
-    {
-      "rank": 32,
-      "lastRank": 34,
-      "entry": 5758628,
-      "team": "rayfc",
-      "manager": "Urlly Ray",
-      "gw": 71,
-      "total": 816
-    },
-    {
-      "rank": 33,
-      "lastRank": 41,
+      "lastRank": 33,
       "entry": 3140607,
       "team": "Shuga and Spice",
       "manager": "Tshwanelo Mokoene",
-      "gw": 108,
-      "total": 809
+      "gw": 47,
+      "total": 856
     },
     {
-      "rank": 34,
+      "rank": 32,
+      "lastRank": 29,
+      "entry": 7064748,
+      "team": "Bruno Marsenal",
+      "manager": "Chris Smoothe",
+      "gw": 21,
+      "total": 854
+    },
+    {
+      "rank": 33,
       "lastRank": 35,
-      "entry": 6517490,
-      "team": "mbuzi fc",
-      "manager": "Thando Mpfumadi",
-      "gw": 69,
-      "total": 806
-    },
-    {
-      "rank": 35,
-      "lastRank": 32,
       "entry": 1229404,
       "team": "The Special One",
       "manager": "Kopano Lekgeu",
-      "gw": 44,
-      "total": 799
+      "gw": 54,
+      "total": 853
+    },
+    {
+      "rank": 34,
+      "lastRank": 32,
+      "entry": 5758628,
+      "team": "rayfc",
+      "manager": "Urlly Ray",
+      "gw": 26,
+      "total": 842
+    },
+    {
+      "rank": 35,
+      "lastRank": 34,
+      "entry": 6517490,
+      "team": "mbuzi fc",
+      "manager": "Thando Mpfumadi",
+      "gw": 31,
+      "total": 837
     },
     {
       "rank": 36,
-      "lastRank": 39,
-      "entry": 6270966,
-      "team": "Mtilikwe Giants",
-      "manager": "Solomon Ndhlovu",
-      "gw": 86,
-      "total": 791
+      "lastRank": 41,
+      "entry": 3981932,
+      "team": "Stark28 FC",
+      "manager": "Anthony Mashigo",
+      "gw": 70,
+      "total": 830
     },
     {
       "rank": 37,
-      "lastRank": 44,
-      "entry": 5691503,
-      "team": "Wa lala wa Saka",
-      "manager": "Tshepang Ramatsoma",
-      "gw": 91,
-      "total": 789
-    },
-    {
-      "rank": 38,
-      "lastRank": 36,
-      "entry": 7584076,
-      "team": "Wirtz Case Scenario",
-      "manager": "Stanley Marsberg",
-      "gw": 52,
-      "total": 782
-    },
-    {
-      "rank": 39,
-      "lastRank": 33,
+      "lastRank": 39,
       "entry": 4031988,
       "team": "DOLOLO FC",
       "manager": "Gavin Kamberipa",
-      "gw": 35,
-      "total": 782
+      "gw": 60,
+      "total": 830
+    },
+    {
+      "rank": 38,
+      "lastRank": 37,
+      "entry": 5691503,
+      "team": "Wa lala wa Saka",
+      "manager": "Tshepang Ramatsoma",
+      "gw": 39,
+      "total": 828
+    },
+    {
+      "rank": 39,
+      "lastRank": 36,
+      "entry": 6270966,
+      "team": "Mtilikwe Giants",
+      "manager": "Solomon Ndhlovu",
+      "gw": 25,
+      "total": 816
     },
     {
       "rank": 40,
-      "lastRank": 37,
-      "entry": 5926860,
-      "team": "Frezco FC",
-      "manager": "Colin Essi",
-      "gw": 41,
-      "total": 768
+      "lastRank": 38,
+      "entry": 7584076,
+      "team": "Wirtz Case Scenario",
+      "manager": "Stanley Marsberg",
+      "gw": 26,
+      "total": 808
     },
     {
       "rank": 41,
       "lastRank": 40,
-      "entry": 3981932,
-      "team": "Stark28 FC",
-      "manager": "Anthony Mashigo",
-      "gw": 58,
-      "total": 760
+      "entry": 5926860,
+      "team": "Frezco FC",
+      "manager": "Colin Essi",
+      "gw": 19,
+      "total": 787
     },
     {
       "rank": 42,
-      "lastRank": 38,
-      "entry": 5013265,
-      "team": "Sagie's Team",
-      "manager": "Sagie Chetty",
-      "gw": 38,
-      "total": 760
+      "lastRank": 44,
+      "entry": 784667,
+      "team": "Maninji FC",
+      "manager": "Idriss Maninji",
+      "gw": 27,
+      "total": 780
     },
     {
       "rank": 43,
@@ -387,26 +387,26 @@
       "entry": 6290638,
       "team": "OCG",
       "manager": "Norbeth Jnr",
-      "gw": 53,
-      "total": 753
+      "gw": 22,
+      "total": 775
     },
     {
       "rank": 44,
       "lastRank": 45,
-      "entry": 784667,
-      "team": "Maninji FC",
-      "manager": "Idriss Maninji",
-      "gw": 60,
-      "total": 753
+      "entry": 2334569,
+      "team": "Impossible",
+      "manager": "Katleho Babedi",
+      "gw": 20,
+      "total": 766
     },
     {
       "rank": 45,
       "lastRank": 42,
-      "entry": 2334569,
-      "team": "Impossible",
-      "manager": "Katleho Babedi",
-      "gw": 45,
-      "total": 746
+      "entry": 5013265,
+      "team": "Sagie's Team",
+      "manager": "Sagie Chetty",
+      "gw": 3,
+      "total": 763
     },
     {
       "rank": 46,
@@ -414,8 +414,8 @@
       "entry": 3202326,
       "team": "Shashalaza FC",
       "manager": "Osego Khomo",
-      "gw": 52,
-      "total": 730
+      "gw": 19,
+      "total": 749
     },
     {
       "rank": 47,
@@ -423,8 +423,8 @@
       "entry": 10686893,
       "team": "327 FC",
       "manager": "Snakhokonke Xulu",
-      "gw": 45,
-      "total": 712
+      "gw": 29,
+      "total": 741
     },
     {
       "rank": 48,
@@ -432,8 +432,8 @@
       "entry": 4212838,
       "team": "Derbyshire City",
       "manager": "Rito Baloyi",
-      "gw": 43,
-      "total": 704
+      "gw": 20,
+      "total": 724
     },
     {
       "rank": 49,
@@ -441,8 +441,8 @@
       "entry": 7840183,
       "team": "False 9",
       "manager": "Thato Magagane",
-      "gw": 42,
-      "total": 700
+      "gw": 20,
+      "total": 720
     },
     {
       "rank": 50,
@@ -450,11 +450,5883 @@
       "entry": 9084675,
       "team": "bhilaz",
       "manager": "Kardishah Mabhena",
-      "gw": 60,
-      "total": 652
+      "gw": 23,
+      "total": 675
     }
   ],
-  "history": {},
-  "nextEvent": null,
-  "teamOfTheWeek": null
+  "history": {
+    "20992": [
+      {
+        "event": 1,
+        "points": 56,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 107,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 28,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 50,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 44,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 6,
+        "points": 55,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 7,
+        "points": 46,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 8,
+        "points": 40,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 9,
+        "points": 62,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 93,
+        "bench": 24,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 39,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 55,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 38,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 78,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 15,
+        "points": 43,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "30406": [
+      {
+        "event": 1,
+        "points": 59,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 112,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 41,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 81,
+        "bench": 17,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 5,
+        "points": 72,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 59,
+        "bench": 27,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 7,
+        "points": 62,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 46,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 51,
+        "bench": 29,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 70,
+        "bench": 25,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 42,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 12,
+        "points": 48,
+        "bench": 22,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 13,
+        "points": 47,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 33,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 15,
+        "points": 83,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "525933": [
+      {
+        "event": 1,
+        "points": 71,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 87,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 58,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 4,
+        "points": 74,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 52,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 6,
+        "points": 66,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 7,
+        "points": 67,
+        "bench": 1,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 8,
+        "points": 30,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 59,
+        "bench": 5,
+        "hit": 4,
+        "transfers": 3
+      },
+      {
+        "event": 10,
+        "points": 83,
+        "bench": 5,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 11,
+        "points": 41,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 12,
+        "points": 53,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 13,
+        "points": 41,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 58,
+        "bench": 11,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 15,
+        "points": 61,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "784667": [
+      {
+        "event": 1,
+        "points": 23,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 43,
+        "bench": 20,
+        "hit": 12,
+        "transfers": 4
+      },
+      {
+        "event": 3,
+        "points": 51,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 75,
+        "bench": 14,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 5,
+        "points": 53,
+        "bench": 10,
+        "hit": 12,
+        "transfers": 4
+      },
+      {
+        "event": 6,
+        "points": 78,
+        "bench": 13,
+        "hit": 20,
+        "transfers": 6
+      },
+      {
+        "event": 7,
+        "points": 74,
+        "bench": 16,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 8,
+        "points": 53,
+        "bench": 13,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 9,
+        "points": 51,
+        "bench": 20,
+        "hit": 16,
+        "transfers": 5
+      },
+      {
+        "event": 10,
+        "points": 95,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 42,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 44,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 13,
+        "points": 44,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 39,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 60,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "857006": [
+      {
+        "event": 1,
+        "points": 66,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 105,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 55,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 87,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 58,
+        "bench": 18,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 6,
+        "points": 75,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 58,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 8,
+        "points": 36,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 9,
+        "points": 64,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 66,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 34,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 12,
+        "points": 48,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 13,
+        "points": 58,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 42,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 73,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "1192840": [
+      {
+        "event": 1,
+        "points": 48,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 118,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 49,
+        "bench": 18,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 4,
+        "points": 85,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 5,
+        "points": 47,
+        "bench": 18,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 6,
+        "points": 70,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 7,
+        "points": 70,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 45,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 55,
+        "bench": 28,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 65,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 40,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 12,
+        "points": 61,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 13,
+        "points": 51,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 55,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 47,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 4,
+        "transfers": 3
+      }
+    ],
+    "1229404": [
+      {
+        "event": 1,
+        "points": 43,
+        "bench": 20,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 89,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 50,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 4,
+        "points": 71,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 50,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 6,
+        "points": 68,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 83,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 8,
+        "points": 44,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 9,
+        "points": 57,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 52,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 32,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 48,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 32,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 36,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 15,
+        "points": 44,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "1439254": [
+      {
+        "event": 1,
+        "points": 46,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 86,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 59,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 4,
+        "points": 95,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 50,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 95,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 7,
+        "points": 65,
+        "bench": 19,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 54,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 60,
+        "bench": 22,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 10,
+        "points": 60,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 36,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 41,
+        "bench": 21,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 13,
+        "points": 50,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 44,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 67,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "1514740": [
+      {
+        "event": 1,
+        "points": 57,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 89,
+        "bench": 23,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 60,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 68,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 52,
+        "bench": 16,
+        "hit": 4,
+        "transfers": 3
+      },
+      {
+        "event": 6,
+        "points": 86,
+        "bench": 11,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 7,
+        "points": 76,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 47,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 9,
+        "points": 54,
+        "bench": 22,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 10,
+        "points": 57,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 47,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 12,
+        "points": 44,
+        "bench": 17,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 13,
+        "points": 49,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 64,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 68,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "1621185": [
+      {
+        "event": 1,
+        "points": 56,
+        "bench": 18,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 71,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 57,
+        "bench": 19,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 80,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 63,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 6,
+        "points": 66,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 7,
+        "points": 61,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 8,
+        "points": 44,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 46,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 59,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 43,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 4
+      },
+      {
+        "event": 12,
+        "points": 59,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 42,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 45,
+        "bench": 21,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 59,
+        "bench": 27,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 5
+      }
+    ],
+    "1665483": [
+      {
+        "event": 1,
+        "points": 72,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 96,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 51,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 4,
+        "points": 78,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 47,
+        "bench": 22,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 65,
+        "bench": 20,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 7,
+        "points": 65,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 39,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 9,
+        "points": 62,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 60,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 40,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 12,
+        "points": 38,
+        "bench": 19,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 13,
+        "points": 40,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 35,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 65,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "2067305": [
+      {
+        "event": 1,
+        "points": 77,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 96,
+        "bench": 23,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 46,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 107,
+        "bench": 21,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 5,
+        "points": 60,
+        "bench": 20,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 84,
+        "bench": 21,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 61,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 44,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 4
+      },
+      {
+        "event": 9,
+        "points": 36,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 62,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 35,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 49,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 61,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 34,
+        "bench": 19,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 60,
+        "bench": 18,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "2334569": [
+      {
+        "event": 1,
+        "points": 42,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 98,
+        "bench": 11,
+        "hit": 16,
+        "transfers": 5
+      },
+      {
+        "event": 3,
+        "points": 44,
+        "bench": 17,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 71,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 36,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 82,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 7,
+        "points": 58,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 8,
+        "points": 33,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 68,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 36,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 41,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 4
+      },
+      {
+        "event": 12,
+        "points": 46,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 13,
+        "points": 29,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 33,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 45,
+        "bench": 20,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "2620114": [
+      {
+        "event": 1,
+        "points": 58,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 104,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 43,
+        "bench": 28,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 4,
+        "points": 62,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 43,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 75,
+        "bench": 4,
+        "hit": 4,
+        "transfers": 3
+      },
+      {
+        "event": 7,
+        "points": 55,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 49,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 9,
+        "points": 55,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 67,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 47,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 12,
+        "points": 52,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 13,
+        "points": 49,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 50,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 71,
+        "bench": 25,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "2764509": [
+      {
+        "event": 1,
+        "points": 50,
+        "bench": 17,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 96,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 56,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 4,
+        "points": 95,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 51,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 6,
+        "points": 68,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 64,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 58,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 42,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 10,
+        "points": 61,
+        "bench": 19,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 37,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 63,
+        "bench": 18,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 63,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 51,
+        "bench": 22,
+        "hit": 0,
+        "transfers": 5
+      },
+      {
+        "event": 15,
+        "points": 67,
+        "bench": 18,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "3140607": [
+      {
+        "event": 1,
+        "points": 68,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 79,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 46,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 56,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 5,
+        "points": 40,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 6,
+        "points": 63,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 7,
+        "points": 55,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 8,
+        "points": 25,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 37,
+        "bench": 24,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 60,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 52,
+        "bench": 18,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 12,
+        "points": 45,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 43,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 32,
+        "bench": 19,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 108,
+        "bench": 20,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 2
+      }
+    ],
+    "3202326": [
+      {
+        "event": 1,
+        "points": 39,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 94,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 56,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 4,
+        "points": 63,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 34,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 44,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 7,
+        "points": 40,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 48,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 42,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 43,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 30,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 56,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 5
+      },
+      {
+        "event": 13,
+        "points": 52,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 37,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 52,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "3981932": [
+      {
+        "event": 1,
+        "points": 31,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 97,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 53,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 4,
+        "points": 37,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 42,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 6,
+        "points": 45,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 75,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 38,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 47,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 10,
+        "points": 59,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 48,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 12,
+        "points": 52,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 46,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 14,
+        "points": 32,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 58,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "4031988": [
+      {
+        "event": 1,
+        "points": 81,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 68,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 40,
+        "bench": 16,
+        "hit": 8,
+        "transfers": 3
+      },
+      {
+        "event": 4,
+        "points": 88,
+        "bench": 22,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 61,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 63,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 43,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 8,
+        "points": 27,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 69,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 53,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 28,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 46,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 5
+      },
+      {
+        "event": 13,
+        "points": 46,
+        "bench": 21,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 42,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 35,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 12,
+        "transfers": 4
+      }
+    ],
+    "4212838": [
+      {
+        "event": 1,
+        "points": 46,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 73,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 59,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 61,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 5,
+        "points": 39,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 52,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 60,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 48,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 24,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 43,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 4
+      },
+      {
+        "event": 11,
+        "points": 28,
+        "bench": 18,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 42,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 44,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 42,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 43,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "4478709": [
+      {
+        "event": 1,
+        "points": 52,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 101,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 56,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 100,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 44,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 6,
+        "points": 66,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 7,
+        "points": 84,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 8,
+        "points": 39,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 58,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 54,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 32,
+        "bench": 17,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 12,
+        "points": 65,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 13,
+        "points": 57,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 49,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 49,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 2
+      }
+    ],
+    "4515134": [
+      {
+        "event": 1,
+        "points": 48,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 85,
+        "bench": 10,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 3,
+        "points": 36,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 4,
+        "points": 72,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 43,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 68,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 87,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 8,
+        "points": 44,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 9,
+        "points": 54,
+        "bench": 26,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 53,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 32,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 12,
+        "points": 59,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 13,
+        "points": 50,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 64,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 40,
+        "bench": 23,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "4966278": [
+      {
+        "event": 1,
+        "points": 48,
+        "bench": 17,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 98,
+        "bench": 23,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 48,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 74,
+        "bench": 27,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 5,
+        "points": 47,
+        "bench": 19,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 79,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 67,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 49,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 43,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 10,
+        "points": 54,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 34,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 34,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 13,
+        "points": 53,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 42,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 79,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 2
+      }
+    ],
+    "5013265": [
+      {
+        "event": 1,
+        "points": 53,
+        "bench": 20,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 66,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 72,
+        "bench": 23,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 4,
+        "points": 60,
+        "bench": 19,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 74,
+        "bench": 25,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 49,
+        "bench": 18,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 7,
+        "points": 48,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 8,
+        "points": 42,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 9,
+        "points": 53,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 68,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 34,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 12,
+        "points": 31,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 13,
+        "points": 35,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 41,
+        "bench": 17,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 15,
+        "points": 38,
+        "bench": 30,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "5022390": [
+      {
+        "event": 1,
+        "points": 54,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 79,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 70,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 99,
+        "bench": 19,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 5,
+        "points": 41,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 81,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 7,
+        "points": 63,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 46,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 45,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 62,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 50,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 51,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 52,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 51,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 42,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "5042302": [
+      {
+        "event": 1,
+        "points": 61,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 76,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 49,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 4,
+        "points": 73,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 50,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 72,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 7,
+        "points": 56,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 8,
+        "points": 34,
+        "bench": 3,
+        "hit": 8,
+        "transfers": 3
+      },
+      {
+        "event": 9,
+        "points": 38,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 59,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 58,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 12,
+        "points": 44,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 13,
+        "points": 46,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 63,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 56,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "5285905": [
+      {
+        "event": 1,
+        "points": 63,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 121,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 55,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 4,
+        "points": 97,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 55,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 79,
+        "bench": 22,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 64,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 50,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 9,
+        "points": 67,
+        "bench": 28,
+        "hit": 0,
+        "transfers": 4
+      },
+      {
+        "event": 10,
+        "points": 66,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 48,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 12,
+        "points": 63,
+        "bench": 17,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 13,
+        "points": 44,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 65,
+        "bench": 17,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 82,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "5691503": [
+      {
+        "event": 1,
+        "points": 42,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 73,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 61,
+        "bench": 12,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 4,
+        "points": 71,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 54,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 57,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 7,
+        "points": 52,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 56,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 9,
+        "points": 39,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 64,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 31,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 12,
+        "points": 31,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 40,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 14,
+        "points": 31,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 91,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 2
+      }
+    ],
+    "5758628": [
+      {
+        "event": 1,
+        "points": 54,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 104,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 44,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 4,
+        "points": 57,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 31,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 6,
+        "points": 61,
+        "bench": 10,
+        "hit": 8,
+        "transfers": 3
+      },
+      {
+        "event": 7,
+        "points": 79,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 61,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 9,
+        "points": 49,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 53,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 28,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 12,
+        "points": 31,
+        "bench": 19,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 13,
+        "points": 54,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 47,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 15,
+        "points": 71,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "5926860": [
+      {
+        "event": 1,
+        "points": 58,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 101,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 52,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 66,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 37,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 47,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 68,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 50,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 40,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 50,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 26,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 42,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 40,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 50,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 41,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "5974302": [
+      {
+        "event": 1,
+        "points": 56,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 102,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 47,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 4,
+        "points": 78,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 32,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 6,
+        "points": 70,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 63,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 8,
+        "points": 41,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 51,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 10,
+        "points": 56,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 52,
+        "bench": 2,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 12,
+        "points": 58,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 49,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 46,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 15,
+        "points": 46,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "6270966": [
+      {
+        "event": 1,
+        "points": 67,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 71,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 35,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 83,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 29,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 71,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 7,
+        "points": 47,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 8,
+        "points": 30,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 66,
+        "bench": 1,
+        "hit": 4,
+        "transfers": 3
+      },
+      {
+        "event": 10,
+        "points": 49,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 34,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 36,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 40,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 51,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 86,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "6290638": [
+      {
+        "event": 1,
+        "points": 55,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 87,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 46,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 59,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 44,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 49,
+        "bench": 0,
+        "hit": 4,
+        "transfers": 5
+      },
+      {
+        "event": 7,
+        "points": 68,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 48,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 37,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 24,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 31,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 58,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 49,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 49,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 53,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "6435257": [
+      {
+        "event": 1,
+        "points": 57,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 89,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 66,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 63,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 5,
+        "points": 75,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 60,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 7,
+        "points": 53,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 37,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 43,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 10,
+        "points": 69,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 39,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 63,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 37,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 32,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 71,
+        "bench": 22,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "6517490": [
+      {
+        "event": 1,
+        "points": 38,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 95,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 56,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 4,
+        "points": 53,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 52,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 41,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 66,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 45,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 34,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 51,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 44,
+        "bench": 28,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 48,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 54,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 60,
+        "bench": 19,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 69,
+        "bench": 22,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "6574790": [
+      {
+        "event": 1,
+        "points": 58,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 104,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 55,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 76,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 39,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 6,
+        "points": 62,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 7,
+        "points": 74,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 8,
+        "points": 63,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 9,
+        "points": 53,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 69,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 32,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 12,
+        "points": 44,
+        "bench": 34,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 13,
+        "points": 42,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 40,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 15,
+        "points": 78,
+        "bench": 25,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "6822432": [
+      {
+        "event": 1,
+        "points": 47,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 99,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 45,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 4,
+        "points": 58,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 69,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 58,
+        "bench": 21,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 63,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 37,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 9,
+        "points": 45,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 10,
+        "points": 72,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 37,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 45,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 47,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 52,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 4
+      },
+      {
+        "event": 15,
+        "points": 73,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "6847405": [
+      {
+        "event": 1,
+        "points": 54,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 84,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 52,
+        "bench": 3,
+        "hit": 16,
+        "transfers": 5
+      },
+      {
+        "event": 4,
+        "points": 73,
+        "bench": 2,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 5,
+        "points": 66,
+        "bench": 4,
+        "hit": 8,
+        "transfers": 3
+      },
+      {
+        "event": 6,
+        "points": 71,
+        "bench": 5,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 7,
+        "points": 86,
+        "bench": 4,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 8,
+        "points": 46,
+        "bench": 2,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 9,
+        "points": 62,
+        "bench": 8,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 10,
+        "points": 74,
+        "bench": 18,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 11,
+        "points": 27,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 46,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 13,
+        "points": 47,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 41,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 75,
+        "bench": 3,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      }
+    ],
+    "6905421": [
+      {
+        "event": 1,
+        "points": 52,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 109,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 49,
+        "bench": 18,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 4,
+        "points": 74,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 51,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 6,
+        "points": 61,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 75,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 41,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 9,
+        "points": 72,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 55,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 33,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 44,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 13,
+        "points": 49,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 52,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 65,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "7000934": [
+      {
+        "event": 1,
+        "points": 42,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 102,
+        "bench": 20,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 58,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 4,
+        "points": 81,
+        "bench": 18,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 56,
+        "bench": 15,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 63,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 7,
+        "points": 65,
+        "bench": 17,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 54,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 9,
+        "points": 67,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 64,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 33,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 12,
+        "points": 38,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 52,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 14,
+        "points": 47,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 51,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "7064748": [
+      {
+        "event": 1,
+        "points": 51,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 94,
+        "bench": 20,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 40,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 75,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 30,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 6,
+        "points": 50,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 7,
+        "points": 56,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 8,
+        "points": 62,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 9,
+        "points": 57,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 78,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 25,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 12,
+        "points": 37,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 62,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 14,
+        "points": 60,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 56,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "7231936": [
+      {
+        "event": 1,
+        "points": 60,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 77,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 66,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 72,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 51,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 73,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 54,
+        "bench": 11,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 48,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 39,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 10,
+        "points": 58,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 11,
+        "points": 30,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 55,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 13,
+        "points": 46,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 55,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 15,
+        "points": 51,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 2
+      }
+    ],
+    "7584076": [
+      {
+        "event": 1,
+        "points": 59,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 101,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 51,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 68,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 65,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 6,
+        "points": 53,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 7,
+        "points": 47,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 8,
+        "points": 31,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 9,
+        "points": 46,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 63,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 34,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 12,
+        "points": 32,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 50,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 14,
+        "points": 30,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 52,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "7729245": [
+      {
+        "event": 1,
+        "points": 54,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 69,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 67,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 4,
+        "points": 67,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 5,
+        "points": 73,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 6,
+        "points": 45,
+        "bench": -1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 63,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 8,
+        "points": 52,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 48,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 10,
+        "points": 71,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 29,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 12,
+        "points": 43,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 46,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 14,
+        "points": 37,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 15,
+        "points": 89,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "7840183": [
+      {
+        "event": 1,
+        "points": 53,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 92,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 41,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 62,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 17,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 63,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 4
+      },
+      {
+        "event": 7,
+        "points": 64,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 8,
+        "points": 33,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 40,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 57,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 24,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 24,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 41,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 47,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 42,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "7927994": [
+      {
+        "event": 1,
+        "points": 55,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 106,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 3,
+        "points": 50,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 76,
+        "bench": 3,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 5,
+        "points": 42,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 61,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 73,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 48,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 42,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 47,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 28,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 46,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 51,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 48,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 62,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "8382938": [
+      {
+        "event": 1,
+        "points": 88,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 97,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 45,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 4,
+        "points": 76,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 39,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 76,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 4
+      },
+      {
+        "event": 7,
+        "points": 62,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 50,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 9,
+        "points": 65,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 65,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 33,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 38,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 13,
+        "points": 37,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 14,
+        "points": 76,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 70,
+        "bench": 29,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "8519235": [
+      {
+        "event": 1,
+        "points": 63,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 2,
+        "points": 103,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 56,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 4,
+        "points": 57,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 34,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 6,
+        "points": 47,
+        "bench": 25,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 79,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 60,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 9,
+        "points": 55,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 10,
+        "points": 63,
+        "bench": 7,
+        "hit": 0,
+        "transfers": 1
+      },
+      {
+        "event": 11,
+        "points": 42,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 53,
+        "bench": 16,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 57,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 3
+      },
+      {
+        "event": 14,
+        "points": 40,
+        "bench": 9,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 57,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "9084675": [
+      {
+        "event": 2,
+        "points": 44,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 3,
+        "points": 61,
+        "bench": 0,
+        "hit": 20,
+        "transfers": 6
+      },
+      {
+        "event": 4,
+        "points": 63,
+        "bench": 0,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 5,
+        "points": 48,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 53,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 60,
+        "bench": 1,
+        "hit": 0,
+        "transfers": 2
+      },
+      {
+        "event": 8,
+        "points": 44,
+        "bench": 0,
+        "hit": 4,
+        "transfers": 2
+      },
+      {
+        "event": 9,
+        "points": 42,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 42,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 38,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 44,
+        "bench": 2,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 50,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 31,
+        "bench": 5,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 60,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ],
+    "10686893": [
+      {
+        "event": 4,
+        "points": 87,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 5,
+        "points": 59,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 6,
+        "points": 51,
+        "bench": 12,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 7,
+        "points": 68,
+        "bench": 13,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 8,
+        "points": 62,
+        "bench": 4,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 9,
+        "points": 63,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 10,
+        "points": 78,
+        "bench": 6,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 11,
+        "points": 31,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 12,
+        "points": 53,
+        "bench": 10,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 13,
+        "points": 52,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 14,
+        "points": 63,
+        "bench": 8,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 15,
+        "points": 45,
+        "bench": 14,
+        "hit": 0,
+        "transfers": 0
+      },
+      {
+        "event": 16,
+        "points": 0,
+        "bench": 0,
+        "hit": 0,
+        "transfers": 0
+      }
+    ]
+  },
+  "nextEvent": {
+    "id": 17,
+    "deadline": "2026-12-26T11:00:00Z",
+    "name": "Gameweek 17"
+  },
+  "teamOfTheWeek": {
+    "nextEvent": {
+      "id": 17,
+      "deadline": "2026-12-26T11:00:00Z",
+      "name": "Gameweek 17"
+    },
+    "gw": 16,
+    "team": "Stark28 FC",
+    "manager": "Anthony Mashigo",
+    "points": 0,
+    "bench": 0,
+    "hit": 0,
+    "chip": "3xc",
+    "players": [
+      {
+        "name": "Raya",
+        "club": "ARS",
+        "position": "GKP",
+        "points": 0,
+        "raw": 0,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 1
+      },
+      {
+        "name": "De Cuyper",
+        "club": "BHA",
+        "position": "DEF",
+        "points": 0,
+        "raw": 0,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 2
+      },
+      {
+        "name": "Hall",
+        "club": "NEW",
+        "position": "DEF",
+        "points": 7,
+        "raw": 7,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 3
+      },
+      {
+        "name": "Silva",
+        "club": "BOU",
+        "position": "DEF",
+        "points": 15,
+        "raw": 15,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 4
+      },
+      {
+        "name": "Barnes",
+        "club": "NEW",
+        "position": "MID",
+        "points": 18,
+        "raw": 18,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 5
+      },
+      {
+        "name": "Schade",
+        "club": "BRE",
+        "position": "MID",
+        "points": 1,
+        "raw": 1,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 6
+      },
+      {
+        "name": "Groß",
+        "club": "BHA",
+        "position": "MID",
+        "points": 0,
+        "raw": 0,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 7
+      },
+      {
+        "name": "Tavernier",
+        "club": "BOU",
+        "position": "MID",
+        "points": 3,
+        "raw": 3,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 8
+      },
+      {
+        "name": "N.Jackson",
+        "club": "AVL",
+        "position": "FWD",
+        "points": 0,
+        "raw": 0,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 9
+      },
+      {
+        "name": "Evanilson",
+        "club": "BOU",
+        "position": "FWD",
+        "points": 2,
+        "raw": 2,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": true,
+        "bench": false,
+        "order": 10
+      },
+      {
+        "name": "Haaland",
+        "club": "MCI",
+        "position": "FWD",
+        "points": 24,
+        "raw": 8,
+        "multiplier": 3,
+        "captain": true,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 11
+      },
+      {
+        "name": "Kinsky",
+        "club": "TOT",
+        "position": "GKP",
+        "points": 0,
+        "raw": 0,
+        "multiplier": 0,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": true,
+        "order": 12
+      },
+      {
+        "name": "Calafiori",
+        "club": "ARS",
+        "position": "DEF",
+        "points": 0,
+        "raw": 0,
+        "multiplier": 0,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": true,
+        "order": 13
+      },
+      {
+        "name": "Cherki",
+        "club": "MCI",
+        "position": "MID",
+        "points": 3,
+        "raw": 3,
+        "multiplier": 0,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": true,
+        "order": 14
+      },
+      {
+        "name": "Egan",
+        "club": "HUL",
+        "position": "DEF",
+        "points": 2,
+        "raw": 2,
+        "multiplier": 0,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": true,
+        "order": 15
+      }
+    ]
+  }
 }
