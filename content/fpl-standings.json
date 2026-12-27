@@ -1,7 +1,7 @@
 {
   "league": "45one Premier League",
   "leagueId": 1306638,
-  "updatedAt": "2026-12-26T21:20:15.201Z",
+  "updatedAt": "2026-12-27T04:05:29.730Z",
   "standings": [
     {
       "rank": 1,
@@ -9,8 +9,8 @@
       "entry": 5285905,
       "team": "Pap & Saka-laka",
       "manager": "Lesedi Kutumela",
-      "gw": 57,
-      "total": 1166
+      "gw": 59,
+      "total": 1168
     },
     {
       "rank": 2,
@@ -18,8 +18,8 @@
       "entry": 2764509,
       "team": "Chazunguza FC",
       "manager": "Wadzanai Musa",
-      "gw": 51,
-      "total": 1070
+      "gw": 53,
+      "total": 1072
     },
     {
       "rank": 3,
@@ -27,44 +27,44 @@
       "entry": 30406,
       "team": "Cherki Blinders",
       "manager": "Itumeleng Lekgeu",
-      "gw": 64,
-      "total": 1063
+      "gw": 68,
+      "total": 1067
     },
     {
       "rank": 4,
-      "lastRank": 3,
-      "entry": 857006,
-      "team": "DMK Denizens F.C",
-      "manager": "Rick Leitch",
-      "gw": 49,
-      "total": 1057
-    },
-    {
-      "rank": 5,
       "lastRank": 6,
       "entry": 1192840,
       "team": "Uzonga fc",
       "manager": "Al~ameen X",
-      "gw": 57,
-      "total": 1057
+      "gw": 60,
+      "total": 1060
+    },
+    {
+      "rank": 5,
+      "lastRank": 3,
+      "entry": 857006,
+      "team": "DMK Denizens F.C",
+      "manager": "Rick Leitch",
+      "gw": 50,
+      "total": 1058
     },
     {
       "rank": 6,
-      "lastRank": 4,
-      "entry": 1439254,
-      "team": "Classic XI",
-      "manager": "Ndaba Ncube",
-      "gw": 49,
-      "total": 1054
-    },
-    {
-      "rank": 7,
       "lastRank": 8,
       "entry": 4478709,
       "team": "TheRealGOAT FC �",
       "manager": "Mbongeni Golide",
-      "gw": 69,
-      "total": 1053
+      "gw": 74,
+      "total": 1058
+    },
+    {
+      "rank": 7,
+      "lastRank": 4,
+      "entry": 1439254,
+      "team": "Classic XI",
+      "manager": "Ndaba Ncube",
+      "gw": 52,
+      "total": 1057
     },
     {
       "rank": 8,
@@ -72,8 +72,8 @@
       "entry": 8382938,
       "team": "Change Name",
       "manager": "Saleboga Ledwaba",
-      "gw": 45,
-      "total": 1045
+      "gw": 46,
+      "total": 1046
     },
     {
       "rank": 9,
@@ -81,8 +81,8 @@
       "entry": 1514740,
       "team": "EndoTheWorld",
       "manager": "Koketso Kekana",
-      "gw": 55,
-      "total": 1026
+      "gw": 57,
+      "total": 1028
     },
     {
       "rank": 10,
@@ -90,8 +90,8 @@
       "entry": 6905421,
       "team": "Litchi FC",
       "manager": "Lee Purdon",
-      "gw": 57,
-      "total": 1022
+      "gw": 59,
+      "total": 1024
     },
     {
       "rank": 11,
@@ -99,8 +99,8 @@
       "entry": 2620114,
       "team": "Ballon D'or Bhengs",
       "manager": "Nsika Bhengu",
-      "gw": 70,
-      "total": 1015
+      "gw": 73,
+      "total": 1018
     },
     {
       "rank": 12,
@@ -108,8 +108,8 @@
       "entry": 6574790,
       "team": "FC Russclat",
       "manager": "Russel M",
-      "gw": 52,
-      "total": 1013
+      "gw": 56,
+      "total": 1017
     },
     {
       "rank": 13,
@@ -117,8 +117,8 @@
       "entry": 8519235,
       "team": "IMBATTABLES FC",
       "manager": "Aphiwe Mange",
-      "gw": 50,
-      "total": 1010
+      "gw": 53,
+      "total": 1013
     },
     {
       "rank": 14,
@@ -135,8 +135,8 @@
       "entry": 7000934,
       "team": "Bruno Penandes",
       "manager": "Chris Thomas",
-      "gw": 53,
-      "total": 1005
+      "gw": 55,
+      "total": 1007
     },
     {
       "rank": 16,
@@ -144,8 +144,8 @@
       "entry": 2067305,
       "team": "Can't Get Any Wirtz",
       "manager": "glynn mckiernan",
-      "gw": 31,
-      "total": 1003
+      "gw": 33,
+      "total": 1005
     },
     {
       "rank": 17,
@@ -153,26 +153,26 @@
       "entry": 6822432,
       "team": "Sakadelics",
       "manager": "Themba Zotwane",
-      "gw": 66,
-      "total": 1002
+      "gw": 69,
+      "total": 1005
     },
     {
       "rank": 18,
-      "lastRank": 16,
-      "entry": 5022390,
-      "team": "Alisson Wonderland",
-      "manager": "rachel mckiernan",
-      "gw": 44,
-      "total": 995
-    },
-    {
-      "rank": 19,
       "lastRank": 18,
       "entry": 1665483,
       "team": "MK07",
       "manager": "Mitchlin Kingsley",
-      "gw": 53,
-      "total": 995
+      "gw": 56,
+      "total": 998
+    },
+    {
+      "rank": 19,
+      "lastRank": 16,
+      "entry": 5022390,
+      "team": "Alisson Wonderland",
+      "manager": "rachel mckiernan",
+      "gw": 46,
+      "total": 997
     },
     {
       "rank": 20,
@@ -180,8 +180,8 @@
       "entry": 4515134,
       "team": "K-Man FC",
       "manager": "Kutloano Tshiafhula",
-      "gw": 51,
-      "total": 979
+      "gw": 54,
+      "total": 982
     },
     {
       "rank": 21,
@@ -189,8 +189,8 @@
       "entry": 7729245,
       "team": "Boas club de'futbol",
       "manager": "Tshiamo Masenya",
-      "gw": 57,
-      "total": 978
+      "gw": 59,
+      "total": 980
     },
     {
       "rank": 22,
@@ -198,8 +198,8 @@
       "entry": 5974302,
       "team": "MATuniTed",
       "manager": "Mthoe Mlonyeni",
-      "gw": 43,
-      "total": 972
+      "gw": 46,
+      "total": 975
     },
     {
       "rank": 23,
@@ -207,8 +207,8 @@
       "entry": 5042302,
       "team": "WHYESEL",
       "manager": "Sphiwe Lekhuleni",
-      "gw": 55,
-      "total": 971
+      "gw": 59,
+      "total": 975
     },
     {
       "rank": 24,
@@ -216,8 +216,8 @@
       "entry": 6435257,
       "team": "Cherki Tigers",
       "manager": "Moleke NKADIMENG",
-      "gw": 54,
-      "total": 967
+      "gw": 58,
+      "total": 971
     },
     {
       "rank": 25,
@@ -225,8 +225,8 @@
       "entry": 3140607,
       "team": "Shuga and Spice",
       "manager": "Tshwanelo Mokoene",
-      "gw": 69,
-      "total": 966
+      "gw": 71,
+      "total": 968
     },
     {
       "rank": 26,
@@ -234,8 +234,8 @@
       "entry": 1621185,
       "team": "Smurk FC",
       "manager": "Lethabo Smurk",
-      "gw": 44,
-      "total": 964
+      "gw": 46,
+      "total": 966
     },
     {
       "rank": 27,
@@ -243,26 +243,26 @@
       "entry": 4966278,
       "team": "Shadow FC",
       "manager": "Sadheshan Govender",
-      "gw": 42,
-      "total": 962
+      "gw": 44,
+      "total": 964
     },
     {
       "rank": 28,
-      "lastRank": 22,
-      "entry": 6847405,
-      "team": "1 Season Wonders",
-      "manager": "Katlego Ledwaba",
-      "gw": 33,
-      "total": 955
-    },
-    {
-      "rank": 29,
       "lastRank": 32,
       "entry": 7927994,
       "team": "Koto Amatsukami",
       "manager": "Sello Ledwaba",
-      "gw": 52,
-      "total": 954
+      "gw": 55,
+      "total": 957
+    },
+    {
+      "rank": 29,
+      "lastRank": 22,
+      "entry": 6847405,
+      "team": "1 Season Wonders",
+      "manager": "Katlego Ledwaba",
+      "gw": 34,
+      "total": 956
     },
     {
       "rank": 30,
@@ -270,8 +270,8 @@
       "entry": 7231936,
       "team": "LeroySane",
       "manager": "Leeroy Magudze",
-      "gw": 42,
-      "total": 949
+      "gw": 45,
+      "total": 952
     },
     {
       "rank": 31,
@@ -279,8 +279,8 @@
       "entry": 1229404,
       "team": "The Special One",
       "manager": "Kopano Lekgeu",
-      "gw": 33,
-      "total": 947
+      "gw": 35,
+      "total": 949
     },
     {
       "rank": 32,
@@ -293,6 +293,15 @@
     },
     {
       "rank": 33,
+      "lastRank": 35,
+      "entry": 5758628,
+      "team": "rayfc",
+      "manager": "Urlly Ray",
+      "gw": 69,
+      "total": 943
+    },
+    {
+      "rank": 34,
       "lastRank": 31,
       "entry": 20992,
       "team": "The Boogeyman",
@@ -301,22 +310,13 @@
       "total": 942
     },
     {
-      "rank": 34,
-      "lastRank": 35,
-      "entry": 5758628,
-      "team": "rayfc",
-      "manager": "Urlly Ray",
-      "gw": 66,
-      "total": 940
-    },
-    {
       "rank": 35,
       "lastRank": 36,
       "entry": 3981932,
       "team": "Stark28 FC",
       "manager": "Anthony Mashigo",
-      "gw": 50,
-      "total": 916
+      "gw": 53,
+      "total": 919
     },
     {
       "rank": 36,
@@ -324,8 +324,8 @@
       "entry": 6517490,
       "team": "mbuzi fc",
       "manager": "Thando Mpfumadi",
-      "gw": 36,
-      "total": 913
+      "gw": 40,
+      "total": 917
     },
     {
       "rank": 37,
@@ -333,8 +333,8 @@
       "entry": 5691503,
       "team": "Wa lala wa Saka",
       "manager": "Tshepang Ramatsoma",
-      "gw": 57,
-      "total": 911
+      "gw": 60,
+      "total": 914
     },
     {
       "rank": 38,
@@ -342,8 +342,8 @@
       "entry": 4031988,
       "team": "DOLOLO FC",
       "manager": "Gavin Kamberipa",
-      "gw": 56,
-      "total": 905
+      "gw": 59,
+      "total": 908
     },
     {
       "rank": 39,
@@ -351,8 +351,8 @@
       "entry": 2334569,
       "team": "Impossible",
       "manager": "Katleho Babedi",
-      "gw": 58,
-      "total": 886
+      "gw": 59,
+      "total": 887
     },
     {
       "rank": 40,
@@ -360,8 +360,8 @@
       "entry": 7584076,
       "team": "Wirtz Case Scenario",
       "manager": "Stanley Marsberg",
-      "gw": 47,
-      "total": 882
+      "gw": 49,
+      "total": 884
     },
     {
       "rank": 41,
@@ -369,8 +369,8 @@
       "entry": 6270966,
       "team": "Mtilikwe Giants",
       "manager": "Solomon Ndhlovu",
-      "gw": 30,
-      "total": 863
+      "gw": 31,
+      "total": 864
     },
     {
       "rank": 42,
@@ -378,8 +378,8 @@
       "entry": 5926860,
       "team": "Frezco FC",
       "manager": "Colin Essi",
-      "gw": 28,
-      "total": 858
+      "gw": 31,
+      "total": 861
     },
     {
       "rank": 43,
@@ -387,8 +387,8 @@
       "entry": 784667,
       "team": "Maninji FC",
       "manager": "Idriss Maninji",
-      "gw": 36,
-      "total": 850
+      "gw": 38,
+      "total": 852
     },
     {
       "rank": 44,
@@ -396,8 +396,8 @@
       "entry": 5013265,
       "team": "Sagie's Team",
       "manager": "Sagie Chetty",
-      "gw": 28,
-      "total": 830
+      "gw": 29,
+      "total": 831
     },
     {
       "rank": 45,
@@ -405,8 +405,8 @@
       "entry": 10686893,
       "team": "327 FC",
       "manager": "Snakhokonke Xulu",
-      "gw": 36,
-      "total": 818
+      "gw": 38,
+      "total": 820
     },
     {
       "rank": 46,
@@ -414,8 +414,8 @@
       "entry": 6290638,
       "team": "OCG",
       "manager": "Norbeth Jnr",
-      "gw": 23,
-      "total": 817
+      "gw": 26,
+      "total": 820
     },
     {
       "rank": 47,
@@ -432,8 +432,8 @@
       "entry": 4212838,
       "team": "Derbyshire City",
       "manager": "Rito Baloyi",
-      "gw": 37,
-      "total": 791
+      "gw": 39,
+      "total": 793
     },
     {
       "rank": 49,
@@ -441,8 +441,8 @@
       "entry": 7840183,
       "team": "False 9",
       "manager": "Thato Magagane",
-      "gw": 30,
-      "total": 785
+      "gw": 31,
+      "total": 786
     },
     {
       "rank": 50,
@@ -450,8 +450,8 @@
       "entry": 9084675,
       "team": "bhilaz",
       "manager": "Kardishah Mabhena",
-      "gw": 50,
-      "total": 748
+      "gw": 53,
+      "total": 751
     }
   ],
   "history": {
@@ -570,7 +570,7 @@
       },
       {
         "event": 17,
-        "points": 0,
+        "points": 36,
         "bench": 0,
         "hit": 0,
         "transfers": 3
@@ -691,8 +691,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 67,
+        "bench": 17,
         "hit": 0,
         "transfers": 2
       }
@@ -812,8 +812,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 57,
+        "bench": 4,
         "hit": 0,
         "transfers": 1
       }
@@ -933,8 +933,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 38,
+        "bench": 7,
         "hit": 8,
         "transfers": 3
       }
@@ -1054,8 +1054,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 50,
+        "bench": 2,
         "hit": 0,
         "transfers": 1
       }
@@ -1175,8 +1175,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 60,
+        "bench": 8,
         "hit": 0,
         "transfers": 1
       }
@@ -1296,8 +1296,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 35,
+        "bench": 19,
         "hit": 0,
         "transfers": 2
       }
@@ -1417,8 +1417,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 52,
+        "bench": 11,
         "hit": 0,
         "transfers": 2
       }
@@ -1538,8 +1538,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 57,
+        "bench": 11,
         "hit": 0,
         "transfers": 1
       }
@@ -1659,8 +1659,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 46,
+        "bench": 14,
         "hit": 0,
         "transfers": 0
       }
@@ -1780,8 +1780,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 56,
+        "bench": 18,
         "hit": 0,
         "transfers": 0
       }
@@ -1901,8 +1901,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 33,
+        "bench": 23,
         "hit": 0,
         "transfers": 0
       }
@@ -2022,8 +2022,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 59,
+        "bench": 2,
         "hit": 0,
         "transfers": 1
       }
@@ -2143,8 +2143,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 73,
+        "bench": 8,
         "hit": 0,
         "transfers": 1
       }
@@ -2264,8 +2264,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 53,
+        "bench": 16,
         "hit": 0,
         "transfers": 2
       }
@@ -2385,8 +2385,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 71,
+        "bench": 19,
         "hit": 0,
         "transfers": 0
       }
@@ -2506,8 +2506,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 31,
+        "bench": 3,
         "hit": 0,
         "transfers": 0
       }
@@ -2627,8 +2627,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 53,
+        "bench": 19,
         "hit": 0,
         "transfers": 1
       }
@@ -2748,8 +2748,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 59,
+        "bench": 11,
         "hit": 4,
         "transfers": 2
       }
@@ -2869,8 +2869,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 39,
+        "bench": 4,
         "hit": 0,
         "transfers": 0
       }
@@ -2990,7 +2990,7 @@
       },
       {
         "event": 17,
-        "points": 0,
+        "points": 72,
         "bench": 0,
         "hit": 0,
         "transfers": 4
@@ -3111,8 +3111,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 54,
+        "bench": 6,
         "hit": 0,
         "transfers": 1
       }
@@ -3232,8 +3232,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 44,
+        "bench": 10,
         "hit": 0,
         "transfers": 2
       }
@@ -3353,8 +3353,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 29,
+        "bench": 13,
         "hit": 0,
         "transfers": 0
       }
@@ -3474,8 +3474,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 46,
+        "bench": 19,
         "hit": 0,
         "transfers": 0
       }
@@ -3595,8 +3595,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 58,
+        "bench": 11,
         "hit": 0,
         "transfers": 1
       }
@@ -3716,8 +3716,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 58,
+        "bench": 13,
         "hit": 0,
         "transfers": 1
       }
@@ -3837,8 +3837,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 60,
+        "bench": 9,
         "hit": 0,
         "transfers": 0
       }
@@ -3958,8 +3958,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 69,
+        "bench": 2,
         "hit": 0,
         "transfers": 0
       }
@@ -4079,8 +4079,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 31,
+        "bench": 1,
         "hit": 0,
         "transfers": 0
       }
@@ -4200,8 +4200,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 46,
+        "bench": 11,
         "hit": 0,
         "transfers": 0
       }
@@ -4321,8 +4321,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 31,
+        "bench": 17,
         "hit": 0,
         "transfers": 0
       }
@@ -4442,8 +4442,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 26,
+        "bench": 10,
         "hit": 0,
         "transfers": 0
       }
@@ -4563,8 +4563,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 57,
+        "bench": 13,
         "hit": 0,
         "transfers": 0
       }
@@ -4684,8 +4684,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 40,
+        "bench": 5,
         "hit": 0,
         "transfers": 0
       }
@@ -4805,8 +4805,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 56,
+        "bench": 11,
         "hit": 0,
         "transfers": 2
       }
@@ -4926,8 +4926,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 69,
+        "bench": 5,
         "hit": 0,
         "transfers": 3
       }
@@ -5047,7 +5047,7 @@
       },
       {
         "event": 17,
-        "points": 0,
+        "points": 34,
         "bench": 0,
         "hit": 0,
         "transfers": 0
@@ -5168,8 +5168,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 59,
+        "bench": 18,
         "hit": 0,
         "transfers": 0
       }
@@ -5289,8 +5289,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 55,
+        "bench": 3,
         "hit": 0,
         "transfers": 2
       }
@@ -5410,8 +5410,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 38,
+        "bench": 2,
         "hit": 0,
         "transfers": 1
       }
@@ -5531,8 +5531,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 45,
+        "bench": 19,
         "hit": 0,
         "transfers": 0
       }
@@ -5652,8 +5652,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 48,
+        "bench": 3,
         "hit": 0,
         "transfers": 2
       }
@@ -5773,8 +5773,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 59,
+        "bench": 8,
         "hit": 0,
         "transfers": 0
       }
@@ -5894,7 +5894,7 @@
       },
       {
         "event": 17,
-        "points": 0,
+        "points": 31,
         "bench": 0,
         "hit": 0,
         "transfers": 0
@@ -6015,8 +6015,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 55,
+        "bench": 7,
         "hit": 0,
         "transfers": 5
       }
@@ -6136,8 +6136,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 46,
+        "bench": 2,
         "hit": 0,
         "transfers": 2
       }
@@ -6257,8 +6257,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 52,
+        "bench": 11,
         "hit": 0,
         "transfers": 2
       }
@@ -6371,8 +6371,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 53,
+        "bench": 5,
         "hit": 0,
         "transfers": 0
       }
@@ -6471,8 +6471,8 @@
       },
       {
         "event": 17,
-        "points": 0,
-        "bench": 0,
+        "points": 38,
+        "bench": 6,
         "hit": 0,
         "transfers": 0
       }
@@ -6490,48 +6490,24 @@
       "name": "Gameweek 18"
     },
     "gw": 17,
-    "team": "Ballon D'or Bhengs",
-    "manager": "Nsika Bhengu",
-    "points": 0,
+    "team": "TheRealGOAT FC �",
+    "manager": "Mbongeni Golide",
+    "points": 72,
     "bench": 0,
     "hit": 0,
-    "chip": null,
+    "chip": "bboost",
     "players": [
       {
-        "name": "Verbruggen",
-        "club": "BHA",
-        "position": "GKP",
-        "points": 7,
-        "raw": 7,
-        "multiplier": 1,
-        "captain": false,
-        "viceCaptain": false,
-        "bench": false,
-        "order": 1
-      },
-      {
-        "name": "Calafiori",
+        "name": "Raya",
         "club": "ARS",
-        "position": "DEF",
+        "position": "GKP",
         "points": 0,
         "raw": 0,
         "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
         "bench": false,
-        "order": 2
-      },
-      {
-        "name": "Kayode",
-        "club": "BRE",
-        "position": "DEF",
-        "points": 6,
-        "raw": 6,
-        "multiplier": 1,
-        "captain": false,
-        "viceCaptain": false,
-        "bench": false,
-        "order": 3
+        "order": 1
       },
       {
         "name": "De Cuyper",
@@ -6543,11 +6519,35 @@
         "captain": false,
         "viceCaptain": false,
         "bench": false,
+        "order": 2
+      },
+      {
+        "name": "Hill",
+        "club": "BOU",
+        "position": "DEF",
+        "points": 4,
+        "raw": 4,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 3
+      },
+      {
+        "name": "Ajer",
+        "club": "BRE",
+        "position": "DEF",
+        "points": 7,
+        "raw": 7,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
         "order": 4
       },
       {
-        "name": "Enzo",
-        "club": "MCI",
+        "name": "Wirtz",
+        "club": "LIV",
         "position": "MID",
         "points": 1,
         "raw": 1,
@@ -6556,6 +6556,18 @@
         "viceCaptain": false,
         "bench": false,
         "order": 5
+      },
+      {
+        "name": "Ødegaard",
+        "club": "ARS",
+        "position": "MID",
+        "points": 0,
+        "raw": 0,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 6
       },
       {
         "name": "Rogers",
@@ -6567,7 +6579,7 @@
         "captain": false,
         "viceCaptain": false,
         "bench": false,
-        "order": 6
+        "order": 7
       },
       {
         "name": "Groß",
@@ -6577,28 +6589,16 @@
         "raw": 3,
         "multiplier": 1,
         "captain": false,
-        "viceCaptain": true,
-        "bench": false,
-        "order": 7
-      },
-      {
-        "name": "Szoboszlai",
-        "club": "LIV",
-        "position": "MID",
-        "points": 10,
-        "raw": 10,
-        "multiplier": 1,
-        "captain": false,
         "viceCaptain": false,
         "bench": false,
         "order": 8
       },
       {
-        "name": "N.Jackson",
-        "club": "AVL",
-        "position": "FWD",
-        "points": 9,
-        "raw": 9,
+        "name": "Barnes",
+        "club": "NEW",
+        "position": "MID",
+        "points": 2,
+        "raw": 2,
         "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
@@ -6606,16 +6606,40 @@
         "order": 9
       },
       {
+        "name": "Thiago",
+        "club": "BRE",
+        "position": "FWD",
+        "points": 2,
+        "raw": 2,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": true,
+        "bench": false,
+        "order": 10
+      },
+      {
         "name": "Haaland",
         "club": "MCI",
         "position": "FWD",
-        "points": 22,
-        "raw": 11,
+        "points": 24,
+        "raw": 12,
         "multiplier": 2,
         "captain": true,
         "viceCaptain": false,
         "bench": false,
-        "order": 10
+        "order": 11
+      },
+      {
+        "name": "Kinsky",
+        "club": "TOT",
+        "position": "GKP",
+        "points": 10,
+        "raw": 10,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": true,
+        "order": 12
       },
       {
         "name": "Calvert-Lewin",
@@ -6626,52 +6650,28 @@
         "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
-        "bench": false,
-        "order": 11
-      },
-      {
-        "name": "Leno",
-        "club": "FUL",
-        "position": "GKP",
-        "points": 1,
-        "raw": 1,
-        "multiplier": 0,
-        "captain": false,
-        "viceCaptain": false,
-        "bench": true,
-        "order": 12
-      },
-      {
-        "name": "Tavernier",
-        "club": "BOU",
-        "position": "MID",
-        "points": 2,
-        "raw": 2,
-        "multiplier": 0,
-        "captain": false,
-        "viceCaptain": false,
         "bench": true,
         "order": 13
       },
       {
-        "name": "Thiaw",
-        "club": "NEW",
+        "name": "Van Hecke",
+        "club": "TOT",
         "position": "DEF",
-        "points": 0,
-        "raw": 0,
-        "multiplier": 0,
+        "points": 9,
+        "raw": 9,
+        "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
         "bench": true,
         "order": 14
       },
       {
-        "name": "Ajayi",
-        "club": "HUL",
+        "name": "Pau",
+        "club": "AVL",
         "position": "DEF",
-        "points": 4,
-        "raw": 4,
-        "multiplier": 0,
+        "points": 0,
+        "raw": 0,
+        "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
         "bench": true,
