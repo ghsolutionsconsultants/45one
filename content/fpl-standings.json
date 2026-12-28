@@ -1,7 +1,7 @@
 {
   "league": "45one Premier League",
   "leagueId": 1306638,
-  "updatedAt": "2026-12-28T04:35:03.803Z",
+  "updatedAt": "2026-12-28T15:28:56.260Z",
   "standings": [
     {
       "rank": 1,
@@ -18,8 +18,8 @@
       "entry": 8382938,
       "team": "Change Name",
       "manager": "Saleboga Ledwaba",
-      "gw": 88,
-      "total": 1088
+      "gw": 90,
+      "total": 1090
     },
     {
       "rank": 3,
@@ -90,8 +90,8 @@
       "entry": 5022390,
       "team": "Alisson Wonderland",
       "manager": "rachel mckiernan",
-      "gw": 90,
-      "total": 1041
+      "gw": 92,
+      "total": 1043
     },
     {
       "rank": 11,
@@ -198,8 +198,8 @@
       "entry": 5974302,
       "team": "MATuniTed",
       "manager": "Mthoe Mlonyeni",
-      "gw": 54,
-      "total": 983
+      "gw": 55,
+      "total": 984
     },
     {
       "rank": 23,
@@ -212,6 +212,24 @@
     },
     {
       "rank": 24,
+      "lastRank": 25,
+      "entry": 1621185,
+      "team": "Smurk FC",
+      "manager": "Lethabo Smurk",
+      "gw": 60,
+      "total": 980
+    },
+    {
+      "rank": 25,
+      "lastRank": 32,
+      "entry": 7927994,
+      "team": "Koto Amatsukami",
+      "manager": "Sello Ledwaba",
+      "gw": 74,
+      "total": 976
+    },
+    {
+      "rank": 26,
       "lastRank": 33,
       "entry": 3140607,
       "team": "Shuga and Spice",
@@ -220,40 +238,22 @@
       "total": 974
     },
     {
-      "rank": 25,
-      "lastRank": 25,
-      "entry": 1621185,
-      "team": "Smurk FC",
-      "manager": "Lethabo Smurk",
-      "gw": 54,
-      "total": 974
+      "rank": 27,
+      "lastRank": 28,
+      "entry": 6435257,
+      "team": "Cherki Tigers",
+      "manager": "Moleke NKADIMENG",
+      "gw": 59,
+      "total": 972
     },
     {
-      "rank": 26,
+      "rank": 28,
       "lastRank": 24,
       "entry": 4966278,
       "team": "Shadow FC",
       "manager": "Sadheshan Govender",
       "gw": 51,
       "total": 971
-    },
-    {
-      "rank": 26,
-      "lastRank": 28,
-      "entry": 6435257,
-      "team": "Cherki Tigers",
-      "manager": "Moleke NKADIMENG",
-      "gw": 58,
-      "total": 971
-    },
-    {
-      "rank": 28,
-      "lastRank": 32,
-      "entry": 7927994,
-      "team": "Koto Amatsukami",
-      "manager": "Sello Ledwaba",
-      "gw": 68,
-      "total": 970
     },
     {
       "rank": 29,
@@ -329,21 +329,21 @@
     },
     {
       "rank": 37,
+      "lastRank": 37,
+      "entry": 5691503,
+      "team": "Wa lala wa Saka",
+      "manager": "Tshepang Ramatsoma",
+      "gw": 75,
+      "total": 929
+    },
+    {
+      "rank": 38,
       "lastRank": 36,
       "entry": 3981932,
       "team": "Stark28 FC",
       "manager": "Anthony Mashigo",
       "gw": 61,
       "total": 927
-    },
-    {
-      "rank": 38,
-      "lastRank": 37,
-      "entry": 5691503,
-      "team": "Wa lala wa Saka",
-      "manager": "Tshepang Ramatsoma",
-      "gw": 66,
-      "total": 920
     },
     {
       "rank": 39,
@@ -360,26 +360,26 @@
       "entry": 5926860,
       "team": "Frezco FC",
       "manager": "Colin Essi",
-      "gw": 64,
-      "total": 894
+      "gw": 65,
+      "total": 895
     },
     {
       "rank": 41,
+      "lastRank": 40,
+      "entry": 6270966,
+      "team": "Mtilikwe Giants",
+      "manager": "Solomon Ndhlovu",
+      "gw": 60,
+      "total": 893
+    },
+    {
+      "rank": 42,
       "lastRank": 39,
       "entry": 7584076,
       "team": "Wirtz Case Scenario",
       "manager": "Stanley Marsberg",
       "gw": 57,
       "total": 892
-    },
-    {
-      "rank": 42,
-      "lastRank": 40,
-      "entry": 6270966,
-      "team": "Mtilikwe Giants",
-      "manager": "Solomon Ndhlovu",
-      "gw": 53,
-      "total": 886
     },
     {
       "rank": 43,
@@ -396,8 +396,8 @@
       "entry": 5013265,
       "team": "Sagie's Team",
       "manager": "Sagie Chetty",
-      "gw": 36,
-      "total": 838
+      "gw": 45,
+      "total": 847
     },
     {
       "rank": 45,
@@ -405,8 +405,8 @@
       "entry": 6290638,
       "team": "OCG",
       "manager": "Norbeth Jnr",
-      "gw": 38,
-      "total": 832
+      "gw": 48,
+      "total": 842
     },
     {
       "rank": 46,
@@ -441,8 +441,8 @@
       "entry": 4212838,
       "team": "Derbyshire City",
       "manager": "Rito Baloyi",
-      "gw": 44,
-      "total": 798
+      "gw": 45,
+      "total": 799
     },
     {
       "rank": 50,
@@ -450,8 +450,8 @@
       "entry": 9084675,
       "team": "bhilaz",
       "manager": "Kardishah Mabhena",
-      "gw": 79,
-      "total": 777
+      "gw": 81,
+      "total": 779
     }
   ],
   "history": {
@@ -1659,8 +1659,8 @@
       },
       {
         "event": 17,
-        "points": 54,
-        "bench": 14,
+        "points": 60,
+        "bench": 8,
         "hit": 0,
         "transfers": 0
       }
@@ -2869,8 +2869,8 @@
       },
       {
         "event": 17,
-        "points": 44,
-        "bench": 4,
+        "points": 45,
+        "bench": 3,
         "hit": 0,
         "transfers": 0
       }
@@ -3353,8 +3353,8 @@
       },
       {
         "event": 17,
-        "points": 36,
-        "bench": 19,
+        "points": 45,
+        "bench": 10,
         "hit": 0,
         "transfers": 0
       }
@@ -3474,8 +3474,8 @@
       },
       {
         "event": 17,
-        "points": 90,
-        "bench": 20,
+        "points": 92,
+        "bench": 18,
         "hit": 0,
         "transfers": 0
       }
@@ -3837,8 +3837,8 @@
       },
       {
         "event": 17,
-        "points": 66,
-        "bench": 10,
+        "points": 75,
+        "bench": 1,
         "hit": 0,
         "transfers": 0
       }
@@ -4079,8 +4079,8 @@
       },
       {
         "event": 17,
-        "points": 64,
-        "bench": 1,
+        "points": 65,
+        "bench": 0,
         "hit": 0,
         "transfers": 0
       }
@@ -4200,8 +4200,8 @@
       },
       {
         "event": 17,
-        "points": 54,
-        "bench": 13,
+        "points": 55,
+        "bench": 12,
         "hit": 0,
         "transfers": 0
       }
@@ -4321,8 +4321,8 @@
       },
       {
         "event": 17,
-        "points": 53,
-        "bench": 18,
+        "points": 60,
+        "bench": 11,
         "hit": 0,
         "transfers": 0
       }
@@ -4442,8 +4442,8 @@
       },
       {
         "event": 17,
-        "points": 38,
-        "bench": 10,
+        "points": 48,
+        "bench": 0,
         "hit": 0,
         "transfers": 0
       }
@@ -4563,8 +4563,8 @@
       },
       {
         "event": 17,
-        "points": 58,
-        "bench": 13,
+        "points": 59,
+        "bench": 12,
         "hit": 0,
         "transfers": 0
       }
@@ -6015,8 +6015,8 @@
       },
       {
         "event": 17,
-        "points": 68,
-        "bench": 7,
+        "points": 74,
+        "bench": 1,
         "hit": 0,
         "transfers": 5
       }
@@ -6136,8 +6136,8 @@
       },
       {
         "event": 17,
-        "points": 88,
-        "bench": 2,
+        "points": 90,
+        "bench": 0,
         "hit": 0,
         "transfers": 2
       }
@@ -6371,8 +6371,8 @@
       },
       {
         "event": 17,
-        "points": 79,
-        "bench": 5,
+        "points": 81,
+        "bench": 3,
         "hit": 0,
         "transfers": 0
       }
@@ -6492,8 +6492,8 @@
     "gw": 17,
     "team": "Alisson Wonderland",
     "manager": "rachel mckiernan",
-    "points": 90,
-    "bench": 20,
+    "points": 92,
+    "bench": 18,
     "hit": 0,
     "chip": null,
     "players": [
@@ -6534,18 +6534,6 @@
         "order": 3
       },
       {
-        "name": "Virgil",
-        "club": "LIV",
-        "position": "DEF",
-        "points": 0,
-        "raw": 0,
-        "multiplier": 1,
-        "captain": false,
-        "viceCaptain": false,
-        "bench": false,
-        "order": 4
-      },
-      {
         "name": "Vuskovic",
         "club": "BHA",
         "position": "DEF",
@@ -6555,7 +6543,7 @@
         "captain": false,
         "viceCaptain": false,
         "bench": false,
-        "order": 5
+        "order": 4
       },
       {
         "name": "Rogers",
@@ -6567,7 +6555,7 @@
         "captain": false,
         "viceCaptain": false,
         "bench": false,
-        "order": 6
+        "order": 5
       },
       {
         "name": "Szoboszlai",
@@ -6579,7 +6567,7 @@
         "captain": false,
         "viceCaptain": false,
         "bench": false,
-        "order": 7
+        "order": 6
       },
       {
         "name": "Wirtz",
@@ -6591,7 +6579,7 @@
         "captain": false,
         "viceCaptain": false,
         "bench": false,
-        "order": 8
+        "order": 7
       },
       {
         "name": "Mbeumo",
@@ -6599,6 +6587,18 @@
         "position": "MID",
         "points": 3,
         "raw": 3,
+        "multiplier": 1,
+        "captain": false,
+        "viceCaptain": false,
+        "bench": false,
+        "order": 8
+      },
+      {
+        "name": "Calvert-Lewin",
+        "club": "LEE",
+        "position": "FWD",
+        "points": 2,
+        "raw": 2,
         "multiplier": 1,
         "captain": false,
         "viceCaptain": false,
@@ -6642,11 +6642,11 @@
         "order": 12
       },
       {
-        "name": "Calvert-Lewin",
-        "club": "LEE",
-        "position": "FWD",
-        "points": 2,
-        "raw": 2,
+        "name": "Virgil",
+        "club": "LIV",
+        "position": "DEF",
+        "points": 0,
+        "raw": 0,
         "multiplier": 0,
         "captain": false,
         "viceCaptain": false,
