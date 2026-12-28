@@ -1,7 +1,7 @@
 {
   "league": "45one Premier League",
   "leagueId": 1306638,
-  "updatedAt": "2026-12-27T21:51:21.468Z",
+  "updatedAt": "2026-12-28T04:35:03.803Z",
   "standings": [
     {
       "rank": 1,
@@ -4684,7 +4684,7 @@
       },
       {
         "event": 17,
-        "points": 40,
+        "points": 57,
         "bench": 5,
         "hit": 0,
         "transfers": 0
@@ -4805,7 +4805,7 @@
       },
       {
         "event": 17,
-        "points": 56,
+        "points": 69,
         "bench": 11,
         "hit": 0,
         "transfers": 2
@@ -4926,8 +4926,8 @@
       },
       {
         "event": 17,
-        "points": 69,
-        "bench": 5,
+        "points": 80,
+        "bench": 6,
         "hit": 0,
         "transfers": 3
       }
@@ -5047,7 +5047,7 @@
       },
       {
         "event": 17,
-        "points": 34,
+        "points": 41,
         "bench": 0,
         "hit": 0,
         "transfers": 0
@@ -5168,8 +5168,8 @@
       },
       {
         "event": 17,
-        "points": 59,
-        "bench": 18,
+        "points": 65,
+        "bench": 19,
         "hit": 0,
         "transfers": 0
       }
@@ -6136,7 +6136,7 @@
       },
       {
         "event": 17,
-        "points": 46,
+        "points": 88,
         "bench": 2,
         "hit": 0,
         "transfers": 2
@@ -6257,8 +6257,8 @@
       },
       {
         "event": 17,
-        "points": 52,
-        "bench": 11,
+        "points": 57,
+        "bench": 12,
         "hit": 0,
         "transfers": 2
       }
@@ -6371,7 +6371,7 @@
       },
       {
         "event": 17,
-        "points": 53,
+        "points": 79,
         "bench": 5,
         "hit": 0,
         "transfers": 0
@@ -6471,8 +6471,8 @@
       },
       {
         "event": 17,
-        "points": 38,
-        "bench": 6,
+        "points": 48,
+        "bench": 16,
         "hit": 0,
         "transfers": 0
       }
